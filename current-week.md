@@ -1,7 +1,7 @@
 # Aktueller Wochenplan: 30.11. bis 6.12.2026
 
 Modus: healthy
-Status: bestätigt, im Gurkerl-Warenkorb (26.11.2026; am 27.11.2026 von Mario angepasst, Lücken vom Agenten nachgefüllt, Korb endstandig 21 Produkte / 75,14 €)
+Status: bestätigt, im Gurkerl-Warenkorb (26.11.2026; am 27.11.2026 von Mario angepasst, Lücken vom Agenten nachgefüllt, Korb endstandig 22 Produkte / 75,14 €)
 
 | Tag | Mittag | Abendessen |
 |---|---|---|
