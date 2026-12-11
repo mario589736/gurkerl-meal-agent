@@ -10,7 +10,7 @@ Meal-Prep: Heiligabend 24.12.2026, Reste am 25.12.
 
 Quelle/Grundlage: Hausmenü nach Marios Wunsch vom 11.12.2026. Patatas bravas, Gambas al ajillo und portugiesische Schokomousse als übliche Zubereitung, ohne einzelnes Blogrezept.
 
-Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, Emi) plus eine kleine Reserve für den 25.12., nicht die üblichen 6 Portionen. Gesund- und 30-Minuten-Regel gelten für dieses Menü nicht, das hat Mario am 11.12.2026 so gesagt. Brot backt Mario selbst.
+Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, Emi) plus eine kleine Reserve für den 25.12., nicht die üblichen 6 Portionen. Gesund- und 30-Minuten-Regel gelten für dieses Menü nicht, das hat Mario am 11.12.2026 so gesagt. Brot fürs Pan con tomate backt Mario selbst. Zum Wischen der Teller holt er am 24.12. zwei frische Baguettes bei der Bio-Bäckerei Öfferl, nicht bei Gurkerl.
 
 ## Zutaten
 
@@ -62,10 +62,16 @@ Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, E
 - 20 g frischer Koriander
 - 2 Limetten
 - Salz (Vorrat)
-- Brot von Mario
+- Brot von Mario, fürs Pan con tomate
 - 1 Knoblauchzehe für die Erwachsenen-Hälfte vom Brot (Vorrat)
 - Olivenöl (Vorrat)
 - 150 g Manchego
+
+### Brot zum Wischen
+- 2 frische Baguette Crousto von der Bio-Bäckerei Öfferl (etwa 400 g das Stück, Weizen mit etwas Roggen, ohne Nüsse und Kerne)
+- Nicht bei Gurkerl bestellen. Am 24.12. vormittags holen.
+- Filiale: Wagramer Straße 94, Donauzentrum, 1220 Wien. Das Center hat am 24.12.2026 für Shops nur 9:00 bis 13:00 Uhr offen.
+- Das Baguette de Vino hat Nüsse und Kerne und eignet sich zum Wischen schlecht.
 
 Eier gesamt: 5 (1 Eigelb für die Mayo, 4 Eier für die Mousse). Das Eiweiß vom Mayo-Ei kann in die Mousse oder bleibt fürs Frühstück.
 
@@ -75,31 +81,33 @@ Eier gesamt: 5 (1 Eigelb für die Mayo, 4 Eier für die Mousse). Das Eiweiß vom
 1. Mousse: Schokolade hacken und mit der Butter über dem Wasserbad schmelzen, nur lauwarm abkühlen lassen. Eier trennen. Eigelbe mit dem Zucker schaumig rühren und unter die Schokolade ziehen. Eiweiß mit der Prise Salz steif schlagen und in zwei Portionen unterheben. In kleine Gläser füllen und mindestens 4 Stunden kalt stellen. Ohne Sahne, ohne Alkohol.
 2. Mayo: Eigelb, Senf, 1 Prise Salz und 1 EL Zitronensaft verrühren. Das Öl zuerst tropfenweise, dann in dünnem Strahl unterschlagen, bis sie fest und glänzend ist. Im Thermomix: Eigelb, Senf, Salz und Zitronensaft 10 Sekunden auf Stufe 4, dann 200 ml Öl bei Stufe 4 in etwa 1 Minute durch den Deckel einlaufen lassen. Kalt stellen.
 3. Bravas-Sauce: Tomaten, gehackten Knoblauch, geräuchertes Paprika, Chiliflocken, Salz und Essig 10 Minuten köcheln. Die Sauce bleibt extra, sie kommt nicht über Emis Kartoffeln.
+4. Zwei Baguette Crousto bei Öfferl im Donauzentrum holen, zwischen 9 und 13 Uhr. In ein Tuch einschlagen, damit die Kruste hält.
 
 ### Nachmittag
-4. Beiried eine Stunde vor dem Braten aus dem Kühlschrank nehmen, trocken tupfen, salzen und pfeffern.
-5. In der Pfanne rundum scharf anbraten. Danach bei 160 °C Ober- und Unterhitze backen, bis die Kerntemperatur 52 bis 54 °C zeigt. Nach dem Anbraten dauert das ungefähr 30 bis 45 Minuten. 15 bis 20 Minuten ruhen lassen, erst dann dünn aufschneiden.
+5. Beiried eine Stunde vor dem Braten aus dem Kühlschrank nehmen, trocken tupfen, salzen und pfeffern.
+6. In der Pfanne rundum scharf anbraten. Danach bei 160 °C Ober- und Unterhitze backen, bis die Kerntemperatur 52 bis 54 °C zeigt. Nach dem Anbraten dauert das ungefähr 30 bis 45 Minuten. 15 bis 20 Minuten ruhen lassen, erst dann dünn aufschneiden.
 
 ### Kurz vor dem Essen
-6. Kartoffeln in grobe Stücke schneiden, kalt abspülen und gut trocknen. Öl heiß, aber nicht rauchend. Portionsweise goldbraun frittieren, auf Küchenpapier, sofort salzen. Mayo und Sauce daneben stellen.
-7. Padrón trocken tupfen, in Olivenöl braten, bis die Haut Blasen wirft, salzen. Einzelne Schoten sind sehr scharf.
-8. Chorizo in Scheiben, in der trockenen Pfanne im eigenen Fett 3 bis 4 Minuten braten.
-9. Garnelen auftauen, abspülen und trocken tupfen. Olivenöl mit Knoblauchscheiben kurz erwärmen, Garnelen von jeder Seite etwa 2 Minuten braten, mit Petersilie und Salz fertig machen. Chili erst am Tisch.
-10. Pico: Paradeiser würfeln, Koriander hacken, mit Limettensaft und Salz mischen. Zwiebel und Chili in ein eigenes Schälchen.
-11. Pan con tomate: Paradeiser reiben, Brot toasten, mit Tomate, Olivenöl und Salz belegen. Knoblauch nur auf die Hälfte für Mario und Anka reiben.
-12. Oliven in eine Schüssel. Manchego rechtzeitig aus dem Kühlschrank, in Spalten schneiden. Die Rinde wird nicht mitgegessen.
+7. Kartoffeln in grobe Stücke schneiden, kalt abspülen und gut trocknen. Öl heiß, aber nicht rauchend. Portionsweise goldbraun frittieren, auf Küchenpapier, sofort salzen. Mayo und Sauce daneben stellen.
+8. Padrón trocken tupfen, in Olivenöl braten, bis die Haut Blasen wirft, salzen. Einzelne Schoten sind sehr scharf.
+9. Chorizo in Scheiben, in der trockenen Pfanne im eigenen Fett 3 bis 4 Minuten braten.
+10. Garnelen auftauen, abspülen und trocken tupfen. Olivenöl mit Knoblauchscheiben kurz erwärmen, Garnelen von jeder Seite etwa 2 Minuten braten, mit Petersilie und Salz fertig machen. Chili erst am Tisch.
+11. Pico: Paradeiser würfeln, Koriander hacken, mit Limettensaft und Salz mischen. Zwiebel und Chili in ein eigenes Schälchen.
+12. Pan con tomate: Paradeiser reiben, Marios Brot toasten, mit Tomate, Olivenöl und Salz belegen. Knoblauch nur auf die Hälfte für Mario und Anka reiben.
+13. Baguette in Stücke schneiden und zum Wischen auf den Tisch stellen, fürs Garnelenöl, die Bravas-Sauce und die Pfannen.
+14. Oliven in eine Schüssel. Manchego rechtzeitig aus dem Kühlschrank, in Spalten schneiden. Die Rinde wird nicht mitgegessen.
 
 ## Für Emi
 
-Kartoffeln mit Mayo. Bravas-Sauce, Chili und die einzelne scharfe Padrón bleiben bei den Erwachsenen. Chorizo ist nur für Mario und Anka. Garnelen ohne Chili. Vom Roastbeef die stärker durchgebratenen Randstücke. Pico ohne Zwiebel und ohne Chili. Brot mit Tomate, ohne Knoblauch. Oliven sind ohne Stein. Manchego in kleinen Stücken, wenn sie Käse mag. Mayo und Mousse sind mit rohem Ei.
+Kartoffeln mit Mayo. Bravas-Sauce, Chili und die einzelne scharfe Padrón bleiben bei den Erwachsenen. Chorizo ist nur für Mario und Anka. Garnelen ohne Chili. Vom Roastbeef die stärker durchgebratenen Randstücke. Pico ohne Zwiebel und ohne Chili. Brot mit Tomate, ohne Knoblauch. Baguette zum Wischen ist auch für Emi da. Oliven sind ohne Stein. Manchego in kleinen Stücken, wenn sie Käse mag. Mayo und Mousse sind mit rohem Ei.
 
 ## Aufbewahrung
 
-Mousse hält sich im Kühlschrank bis zum 25.12. Mayo wegen des rohen Eis ebenfalls nur bis zum nächsten Tag. Roastbeef nach dem Aufschneiden kühlen und am 25. kalt essen. Frittierte Kartoffeln nicht aufwärmen. Garnelen-Reste einmal gründlich erhitzen und nicht wieder einfrieren.
+Mousse hält sich im Kühlschrank bis zum 25.12. Mayo wegen des rohen Eis ebenfalls nur bis zum nächsten Tag. Roastbeef nach dem Aufschneiden kühlen und am 25. kalt essen. Frittierte Kartoffeln nicht aufwärmen. Garnelen-Reste einmal gründlich erhitzen und nicht wieder einfrieren. Baguette vom 24. ist am 25. nur noch zum Toasten gut.
 
 ## Einkauf Gurkerl
 
-Nicht vor dem 22.12.2026 in den Korb legen, damit Beiried, Padrón und Kräuter frisch ankommen. Vorher den Korb prüfen: Ankas Wocheneinkauf ab 21.12. nicht anrühren und nichts doppelt hineinlegen. Preise sind Xtra-Preise vom 11.12.2026 und werden beim Befüllen neu gelesen.
+Nicht vor dem 22.12.2026 in den Korb legen, damit Beiried, Padrón und Kräuter frisch ankommen. Vorher den Korb prüfen: Ankas Wocheneinkauf ab 21.12. nicht anrühren und nichts doppelt hineinlegen. Preise sind Xtra-Preise vom 11.12.2026 und werden beim Befüllen neu gelesen. Die Baguettes kommen nicht in diesen Korb.
 
 | Produkt | Nr. | Menge | Preis | Für |
 |---|---|---|---|---|
@@ -122,6 +130,8 @@ Nicht vor dem 22.12.2026 in den Korb legen, damit Beiried, Padrón und Kräuter 
 
 Summe am 11.12.2026: 16 Produkte, 21 Packungen, 94,04 €. Ohne die Eier: 90,72 €.
 
-Nicht bestellen, steht in der Vorratskammer: Olivenöl, Butter, Salz, Pfeffer, Chiliflocken, Senf, Zucker, Knoblauch, Zwiebeln, stückige Tomaten, Essig. Brot backt Mario.
+Nicht bestellen, steht in der Vorratskammer: Olivenöl, Butter, Salz, Pfeffer, Chiliflocken, Senf, Zucker, Knoblauch, Zwiebeln, stückige Tomaten, Essig. Brot fürs Pan con tomate backt Mario.
+
+Selbst holen am 24.12. vormittags: 2 Baguette Crousto bei Öfferl, Donauzentrum, Wagramer Straße 94. Shops dort nur 9:00 bis 13:00 Uhr. Quelle der Öffnungszeit: Westfield Donau Zentrum, Weihnachtszeiten 2026.
 
 Das BIO-Sonnenblumenöl von Alnatura ist nativ und taugt nicht zum Frittieren. Deshalb das raffinierte Kitchin-Öl.
