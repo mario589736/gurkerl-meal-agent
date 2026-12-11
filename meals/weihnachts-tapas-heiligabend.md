@@ -73,7 +73,7 @@ Eier gesamt: 5 (1 Eigelb für die Mayo, 4 Eier für die Mousse). Das Eiweiß vom
 
 ### Vormittag
 1. Mousse: Schokolade hacken und mit der Butter über dem Wasserbad schmelzen, nur lauwarm abkühlen lassen. Eier trennen. Eigelbe mit dem Zucker schaumig rühren und unter die Schokolade ziehen. Eiweiß mit der Prise Salz steif schlagen und in zwei Portionen unterheben. In kleine Gläser füllen und mindestens 4 Stunden kalt stellen. Ohne Sahne, ohne Alkohol.
-2. Mayo: Eigelb, Senf, 1 Prise Salz und 1 EL Zitronensaft verrühren. Das Öl zuerst tropfenweise, dann in dünem Strahl unterschlagen, bis sie fest und glänzend ist. Im Thermomix: Eigelb, Senf, Salz und Zitronensaft 10 Sekunden auf Stufe 4, dann 200 ml Öl bei Stufe 4 in etwa 1 Minute durch den Deckel einlaufen lassen. Kalt stellen.
+2. Mayo: Eigelb, Senf, 1 Prise Salz und 1 EL Zitronensaft verrühren. Das Öl zuerst tropfenweise, dann in dünnem Strahl unterschlagen, bis sie fest und glänzend ist. Im Thermomix: Eigelb, Senf, Salz und Zitronensaft 10 Sekunden auf Stufe 4, dann 200 ml Öl bei Stufe 4 in etwa 1 Minute durch den Deckel einlaufen lassen. Kalt stellen.
 3. Bravas-Sauce: Tomaten, gehackten Knoblauch, geräuchertes Paprika, Chiliflocken, Salz und Essig 10 Minuten köcheln. Die Sauce bleibt extra, sie kommt nicht über Emis Kartoffeln.
 
 ### Nachmittag
