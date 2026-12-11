@@ -1,33 +1,32 @@
-# Aktueller Wochenplan: 30.11. bis 6.12.2026
+# Aktueller Wochenplan: 14.12. bis 20.12.2026
 
 Modus: healthy
-Status: bestätigt und von Mario am 27.11.2026 bestellt (22 Produkte, 75,14 €)
+Status: bestätigt von Mario am 11.12.2026 (29 Produkte im Korb, ca. 105 €)
 
 | Tag | Mittag | Abendessen |
 |---|---|---|
-| Montag | (bestehend) | Brotzeit (4 Personen) |
+| Montag | frei | Healthy Bohnen-Käse-Wraps (6 Portionen) |
 | Dienstag | frei | Healthy Pasta mit roter Linsen-Tomatensauce |
-| Mittwoch | Reste von Pasta mit roter Linsen-Tomatensauce | Healthy Gnocchi-Pfanne mit Zucchini, Bohnen, Mozzarella |
-| Donnerstag | Reste von Gnocchi-Pfanne | Healthy Spinat mit Kartoffeln und Ei |
-| Freitag | Reste von Spinat mit Kartoffeln und Ei | Healthy Gemüse-Berglinsen-Eintopf mit Vollkornbrot |
-| Samstag | Reste von Gemüse-Berglinsen-Eintopf | frei |
+| Mittwoch | Reste von Bohnen-Käse-Wraps | Healthy Ofen-Frittata mit Brokkoli und Paprika |
+| Donnerstag | Reste von Ofen-Frittata | Healthy Blechgemüse mit Kichererbsen, Feta und Bulgur |
+| Freitag | Reste von Blechgemüse | Healthy Shakshuka mit weißen Bohnen und Vollkornbrot |
+| Samstag | Reste von Shakshuka | frei |
 | Sonntag | frei | frei |
 
 ## Gerichte für den Gurkerl-Einkauf
 
-- `meals/brotzeit.md` (4 Personen)
+- `meals/healthy-bohnen-kaese-wraps.md` (6 Portionen)
 - `meals/healthy-rote-linsen-pasta.md` (6 Portionen)
-- `meals/healthy-gnocchi-zucchini-pfanne.md` (6 Portionen)
-- `meals/healthy-spinat-kartoffeln-ei.md` (6 Portionen)
-- `meals/healthy-gemuese-linsen-eintopf.md` (6 Portionen)
+- `meals/healthy-ofen-frittata.md` (6 Portionen)
+- `meals/healthy-blechgemuese-kichererbsen-feta.md` (6 Portionen)
+- `meals/healthy-shakshuka-weisse-bohnen.md` (6 Portionen)
 
 ## Hinweise
 
 - Vollkornbrot backt Mario selbst, nicht über Gurkerl.
-- Linsen fürs Eintopf und TK-Erbsen für die Linsenpasta sind zuhause (Vorrat).
-- Passata (5 Flaschen) und weiße Bohnen sind zuhause, nicht im Korb.
-- Erdäpfel: 2 kg bestellt, Rezeptbedarf 2,4 kg, Rest zuhause bzw. bewusst so.
-- Mozzarella: 2x Miil 125 g (0,67 €/Stk), vom günstigeren Anbieter, von Mario gewünscht.
-- Mini San Marzano nicht verfügbar, ersetzt durch Cherrytomaten an der Rispe.
-- Miil Obers zum Kochen nicht gefunden.
-- Am 27.11.2026 neu im Korb: BIO Avocado, Walnüsse, 2x Weizenmehl Typ 700 (Eigeneinsätze).
+- Pasta, rote Linsen und Bulgur sind Vorrat (pantry.md), nicht bestellt.
+- Mini San Marzano nicht verfügbar, ersetzt durch BIO Pflaumen/Cherrytomaten 250 g.
+- nöm Topfen 10% nicht verfügbar, Fallback: 2x Miil Topfen 20% + 2x Miil Magertopfen 1:1 mischen.
+- Vollkorn-Wraps nicht bei Gurkerl, Ersatz: CasaMexico Weizentortillas 20 cm, 450 g (8 Stück).
+- BIO Paprika rot nur zu 1 Stück verfügbar, Rest als BIO Paprika mix (5x 2 Stück).
+- Eier: 4x Nest 10er = 40 Stück (Bedarf 32: Wocheneinkauf 10, Shakshuka 10, Frittata 12).
