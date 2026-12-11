@@ -10,7 +10,7 @@ Meal-Prep: Heiligabend 24.12.2026, Reste am 25.12.
 
 Quelle/Grundlage: Hausmenü nach Marios Wunsch vom 11.12.2026. Patatas bravas, Gambas al ajillo und portugiesische Schokomousse als übliche Zubereitung, ohne einzelnes Blogrezept.
 
-Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, Emi) plus eine kleine Reserve für den 25.12., nicht die üblichen 6 Portionen. Gesund- und 30-Minuten-Regel gelten für dieses Menü nicht, das hat Mario am 11.12.2026 so gesagt. Brot fürs Pan con tomate backt Mario selbst. Zum Wischen der Teller holt er am 24.12. zwei frische Baguettes bei der Bio-Bäckerei Öfferl, nicht bei Gurkerl.
+Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, Emi) plus eine kleine Reserve für den 25.12., nicht die üblichen 6 Portionen. Gesund- und 30-Minuten-Regel gelten für dieses Menü nicht, das hat Mario am 11.12.2026 so gesagt. Brot fürs Pan con tomate backt Mario selbst. Zum Wischen der Teller holt er am 24.12. zwei frische Baguettes bei der Bio-Bäckerei Öfferl, nicht bei Gurkerl. Getränke sind für Mario und Anka. Der Aperitif ist eine Flasche Mionetto Orange Spritz. Ein trockener alkoholfreier Wein (unter 9 g Restzucker pro Liter) war am 11.12.2026 bei Gurkerl nicht belegt, die Flasche folgt nach Marios Wahl.
 
 ## Zutaten
 
@@ -67,6 +67,11 @@ Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, E
 - Olivenöl (Vorrat)
 - 150 g Manchego
 
+### Getränke (Mario und Anka)
+- 1 Flasche Mionetto Orange Spritz Aperitivo alkoholfrei, 0,75 l. 90 % entalkoholisierter Wein, Bitternote von Chinin, Farbe aus Karamell, Apfel, Süßkartoffel und Karotte. 8,5 g Zucker pro 100 ml. Das ist der Aperitif, kein trockener Wein.
+- 1 Flasche alkoholfreier Wein, trocken. Am 11.12.2026 bei Gurkerl nicht belegt (unter 9 g Restzucker pro Liter). Kandidaten stehen in der Einkaufsliste, die Flasche folgt nach Marios Wahl.
+- Rechtzeitig kalt stellen, etwa 6 bis 8 °C.
+
 ### Brot zum Wischen
 - 2 frische Baguette Crousto von der Bio-Bäckerei Öfferl (etwa 400 g das Stück, Weizen mit etwas Roggen, ohne Nüsse und Kerne)
 - Nicht bei Gurkerl bestellen. Am 24.12. vormittags holen.
@@ -96,14 +101,15 @@ Eier gesamt: 5 (1 Eigelb für die Mayo, 4 Eier für die Mousse). Das Eiweiß vom
 12. Pan con tomate: Paradeiser reiben, Marios Brot toasten, mit Tomate, Olivenöl und Salz belegen. Knoblauch nur auf die Hälfte für Mario und Anka reiben.
 13. Baguette in Stücke schneiden und zum Wischen auf den Tisch stellen, fürs Garnelenöl, die Bravas-Sauce und die Pfannen.
 14. Oliven in eine Schüssel. Manchego rechtzeitig aus dem Kühlschrank, in Spalten schneiden. Die Rinde wird nicht mitgegessen.
+15. Mionetto und den Wein aus dem Kühlschrank auf den Tisch stellen. Nur für Mario und Anka.
 
 ## Für Emi
 
-Kartoffeln mit Mayo. Bravas-Sauce, Chili und die einzelne scharfe Padrón bleiben bei den Erwachsenen. Chorizo ist nur für Mario und Anka. Garnelen ohne Chili. Vom Roastbeef die stärker durchgebratenen Randstücke. Pico ohne Zwiebel und ohne Chili. Brot mit Tomate, ohne Knoblauch. Baguette zum Wischen ist auch für Emi da. Oliven sind ohne Stein. Manchego in kleinen Stücken, wenn sie Käse mag. Mayo und Mousse sind mit rohem Ei.
+Kartoffeln mit Mayo. Bravas-Sauce, Chili und die einzelne scharfe Padrón bleiben bei den Erwachsenen. Chorizo ist nur für Mario und Anka. Garnelen ohne Chili. Vom Roastbeef die stärker durchgebratenen Randstücke. Pico ohne Zwiebel und ohne Chili. Brot mit Tomate, ohne Knoblauch. Baguette zum Wischen ist auch für Emi da. Oliven sind ohne Stein. Manchego in kleinen Stücken, wenn sie Käse mag. Mayo und Mousse sind mit rohem Ei. Aperitif und Wein sind nur für Mario und Anka.
 
 ## Aufbewahrung
 
-Mousse hält sich im Kühlschrank bis zum 25.12. Mayo wegen des rohen Eis ebenfalls nur bis zum nächsten Tag. Roastbeef nach dem Aufschneiden kühlen und am 25. kalt essen. Frittierte Kartoffeln nicht aufwärmen. Garnelen-Reste einmal gründlich erhitzen und nicht wieder einfrieren. Baguette vom 24. ist am 25. nur noch zum Toasten gut.
+Mousse hält sich im Kühlschrank bis zum 25.12. Mayo wegen des rohen Eis ebenfalls nur bis zum nächsten Tag. Roastbeef nach dem Aufschneiden kühlen und am 25. kalt essen. Frittierte Kartoffeln nicht aufwärmen. Garnelen-Reste einmal gründlich erhitzen und nicht wieder einfrieren. Baguette vom 24. ist am 25. nur noch zum Toasten gut. Angebrauchte Flaschen am 25. noch trinken, den Mionetto innerhalb von ein paar Tagen.
 
 ## Einkauf Gurkerl
 
@@ -127,8 +133,15 @@ Nicht vor dem 22.12.2026 in den Korb legen, damit Beiried, Padrón und Kräuter 
 | BIO Limette, lose | 30145 | 2 | 1,18 € | Pico |
 | Petersilie frisch, im Bund, 30 g | 7743 | 1 | 0,99 € | Garnelen |
 | Zitrone, lose | 24243 | 1 | 0,99 € | Mayo. BIO nur als 500-g-Netz |
+| Mionetto Orange Spritz Aperitivo alkoholfrei, 0,75 l | 47652 | 1 | 14,55 € | Aperitif für Mario und Anka |
 
-Summe am 11.12.2026: 16 Produkte, 21 Packungen, 94,04 €. Ohne die Eier: 90,72 €.
+Summe am 11.12.2026 ohne den Wein: 17 Produkte, 22 Packungen, 108,59 €. Ohne die Eier: 105,27 €.
+
+Wein, noch offen, Stand 11.12.2026. Trocken wäre unter 9 g Restzucker pro Liter. Keine belegte Flasche im Sortiment liegt darunter:
+- Kolonne Null Rosé Prickelnd alkoholfrei, Nr. 33462, 16,95 €, 2,9 g Zucker pro 100 ml
+- Hagn Zero Grüner Veltliner, Nr. 39991, 11,35 €, 35 g Restzucker pro Liter laut Weingut Hagn
+- La Gioiosa Frizzante 0 %, Nr. 50639, 4,99 €, bei Gurkerl als weiß und halbtrocken geführt, Zuckerwert fehlt
+- Mayer Alkoholfrei, Nr. 38166, 7,19 € statt 8,99 € bis 31.12.2026, Restzucker nicht veröffentlicht
 
 Nicht bestellen, steht in der Vorratskammer: Olivenöl, Butter, Salz, Pfeffer, Chiliflocken, Senf, Zucker, Knoblauch, Zwiebeln, stückige Tomaten, Essig. Brot fürs Pan con tomate backt Mario.
 
