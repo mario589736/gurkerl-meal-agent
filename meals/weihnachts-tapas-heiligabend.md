@@ -10,7 +10,7 @@ Meal-Prep: Heiligabend 24.12.2026, Reste am 25.12.
 
 Quelle/Grundlage: Hausmenü nach Marios Wunsch vom 11.12.2026. Patatas bravas, Gambas al ajillo und portugiesische Schokomousse als übliche Zubereitung, ohne einzelnes Blogrezept.
 
-Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, Emi) plus eine kleine Reserve für den 25.12., nicht die üblichen 6 Portionen. Gesund- und 30-Minuten-Regel gelten für dieses Menü nicht, das hat Mario am 11.12.2026 so gesagt. Brot fürs Pan con tomate backt Mario selbst. Zum Wischen der Teller holt er am 24.12. zwei frische Baguettes bei der Bio-Bäckerei Öfferl, nicht bei Gurkerl. Getränke sind für Mario und Anka. Der Aperitif ist eine Flasche Mionetto Orange Spritz. Der Wein ist eine Flasche Mayer Alkoholfrei vom Weingut Mayer am Pfarrplatz, von Mario am 11.12.2026 gewählt. Der Restzucker dieser Flasche ist nicht veröffentlicht, unter 9 g pro Liter ist damit nicht belegt.
+Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, Emi) plus eine kleine Reserve für den 25.12., nicht die üblichen 6 Portionen. Gesund- und 30-Minuten-Regel gelten für dieses Menü nicht, das hat Mario am 11.12.2026 so gesagt. Brot fürs Pan con tomate backt Mario selbst. Zum Wischen der Teller holt er am 24.12. zwei frische Baguettes bei der Bio-Bäckerei Öfferl, nicht bei Gurkerl. Getränke sind für Mario und Anka. Der Aperitif ist eine Flasche Mionetto Orange Spritz. Der Wein ist eine Flasche Evil Twin vom Weingut Bergdolt-Reif & Nett, alkoholfreier Orange Wine aus Muskateller, von Mario am 12.12.2026 gewählt. Das Weingut gibt 0 g Restzucker pro Liter an. Mario bestellt die Flasche selbst bei nullkommawein.de. Sie kommt nicht in den Gurkerl-Korb.
 
 ## Zutaten
 
@@ -69,8 +69,8 @@ Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, E
 
 ### Getränke (Mario und Anka)
 - 1 Flasche Mionetto Orange Spritz Aperitivo alkoholfrei, 0,75 l. 90 % entalkoholisierter Wein, Bitternote von Chinin, Farbe aus Karamell, Apfel, Süßkartoffel und Karotte. 8,5 g Zucker pro 100 ml. Das ist der Aperitif, kein trockener Wein.
-- 1 Flasche Mayer Alkoholfrei, 0,75 l, Weingut Mayer am Pfarrplatz, Wien. Grüner Veltliner, Riesling, Weißburgunder und Welschriesling. Von Mario am 11.12.2026 gewählt. Gurkerl-Produkt 38166, 7,19 € statt 8,99 € bis 31.12.2026. Restzucker ist nicht veröffentlicht. Still, Schraubverschluss, Alkohol höchstens 0,38 %.
-- Mayer bei 9 bis 11 °C trinken, den Mionetto ebenfalls kalt stellen.
+- 1 Flasche Evil Twin, 0,75 l, Weingut Bergdolt-Reif & Nett, Duttweiler/Pfalz. Alkoholfreier Orange Wine aus Muskateller, 22 Monate im Barrique, unfiltriert. Von Mario am 12.12.2026 gewählt. Das Weingut gibt 0 g Restzucker pro Liter, 0,27 % vol und 6,8 g Säure pro Liter an. Bei Vinello steht in der Nährwerttabelle 0 g Zucker pro 100 ml und 5 kcal. Herb, kräuterig, intensiv. Nicht bei Gurkerl. Mario bestellt sie selbst bei nullkommawein.de. Stand 12.12.2026: 19,90 €, Versand nach Österreich 14 €, Lieferzeit 2 bis 8 Werktage. Bestellen bis 14.12.2026, damit sie vor dem 24.12. in Wien ist.
+- Evil Twin bei 10 bis 12 °C trinken, den Mionetto kalt stellen.
 
 ### Brot zum Wischen
 - 2 frische Baguette Crousto von der Bio-Bäckerei Öfferl (etwa 400 g das Stück, Weizen mit etwas Roggen, ohne Nüsse und Kerne)
@@ -101,7 +101,7 @@ Eier gesamt: 5 (1 Eigelb für die Mayo, 4 Eier für die Mousse). Das Eiweiß vom
 12. Pan con tomate: Paradeiser reiben, Marios Brot toasten, mit Tomate, Olivenöl und Salz belegen. Knoblauch nur auf die Hälfte für Mario und Anka reiben.
 13. Baguette in Stücke schneiden und zum Wischen auf den Tisch stellen, fürs Garnelenöl, die Bravas-Sauce und die Pfannen.
 14. Oliven in eine Schüssel. Manchego rechtzeitig aus dem Kühlschrank, in Spalten schneiden. Die Rinde wird nicht mitgegessen.
-15. Mionetto und den Mayer aus dem Kühlschrank auf den Tisch stellen. Nur für Mario und Anka. Der Mayer schmeckt bei 9 bis 11 °C.
+15. Mionetto und den Evil Twin aus dem Kühlschrank auf den Tisch stellen. Nur für Mario und Anka. Der Evil Twin schmeckt bei 10 bis 12 °C.
 
 ## Für Emi
 
@@ -113,7 +113,7 @@ Mousse hält sich im Kühlschrank bis zum 25.12. Mayo wegen des rohen Eis ebenfa
 
 ## Einkauf Gurkerl
 
-Nicht vor dem 22.12.2026 in den Korb legen, damit Beiried, Padrón und Kräuter frisch ankommen. Vorher den Korb prüfen: Ankas Wocheneinkauf ab 21.12. nicht anrühren und nichts doppelt hineinlegen. Preise sind Xtra-Preise vom 11.12.2026 und werden beim Befüllen neu gelesen. Die Baguettes kommen nicht in diesen Korb.
+Nicht vor dem 22.12.2026 in den Korb legen, damit Beiried, Padrón und Kräuter frisch ankommen. Vorher den Korb prüfen: Ankas Wocheneinkauf ab 21.12. nicht anrühren und nichts doppelt hineinlegen. Preise sind Xtra-Preise vom 11.12.2026 und werden beim Befüllen neu gelesen. Die Baguettes und der Evil Twin kommen nicht in diesen Korb.
 
 | Produkt | Nr. | Menge | Preis | Für |
 |---|---|---|---|---|
@@ -134,13 +134,16 @@ Nicht vor dem 22.12.2026 in den Korb legen, damit Beiried, Padrón und Kräuter 
 | Petersilie frisch, im Bund, 30 g | 7743 | 1 | 0,99 € | Garnelen |
 | Zitrone, lose | 24243 | 1 | 0,99 € | Mayo. BIO nur als 500-g-Netz |
 | Mionetto Orange Spritz Aperitivo alkoholfrei, 0,75 l | 47652 | 1 | 14,55 € | Aperitif für Mario und Anka |
-| Mayer Alkoholfrei, 0,75 l | 38166 | 1 | 7,19 € | Wein für Mario und Anka. Angebot statt 8,99 € bis 31.12.2026 |
 
-Summe am 11.12.2026 mit dem Wein: 18 Produkte, 23 Packungen, 115,78 €. Ohne die Eier: 112,46 €.
+Summe am 11.12.2026 ohne den Wein: 17 Produkte, 22 Packungen, 108,59 €. Ohne die Eier: 105,27 €.
 
-Wein steht seit 11.12.2026: Mayer Alkoholfrei, Nr. 38166. Der Restzucker ist nicht veröffentlicht. Die anderen geprüften Flaschen kommen nicht in den Korb: Kolonne Null Nr. 33462, Hagn Zero Nr. 39991, La Gioiosa Nr. 50639, Mayer Rosé Nr. 45073.
+Der Mayer Alkoholfrei (Gurkerl Nr. 38166) kommt nicht in den Korb. Er ist lieblich, etwa 29 g Restzucker pro Liter. Ebenfalls geprüft und nicht gewählt: Kolonne Null Nr. 33462, Hagn Zero Nr. 39991, La Gioiosa Nr. 50639, Mayer Rosé Nr. 45073.
 
 Nicht bestellen, steht in der Vorratskammer: Olivenöl, Butter, Salz, Pfeffer, Chiliflocken, Senf, Zucker, Knoblauch, Zwiebeln, stückige Tomaten, Essig. Brot fürs Pan con tomate backt Mario.
+
+Selbst bestellen, bis 14.12.2026: 1 Flasche Evil Twin (Orange Wine) entalkoholisiert, 0,75 l. Am 12.12.2026 bei nullkommawein.de auf Lager, 19,90 €, Versand nach Österreich 14 €, Lieferzeit 2 bis 8 Werktage. Zusammen 33,90 €. Link: https://nullkommawein.de/products/evil-twin-orange-wine-alkoholfreier-wein
+
+Am 12.12.2026 sonst geprüft: Der Weingutsshop shop-nett-weine.de hat die Flasche für 29 € und versendet nur innerhalb Deutschlands (1 bis 5 Flaschen 11,50 €). nullkohol.de hat sie für 29,99 €, versendet nur in Deutschland und erst ab 3 Flaschen. Vinello führt sie für 23,48 € mit 0 g Zucker pro 100 ml in der Nährwerttabelle und hatte sie am 12.12. nicht auf Lager.
 
 Selbst holen am 24.12. vormittags: 2 Baguette Crousto bei Öfferl, Donauzentrum, Wagramer Straße 94. Shops dort nur 9:00 bis 13:00 Uhr. Quelle der Öffnungszeit: Westfield Donau Zentrum, Weihnachtszeiten 2026.
 
