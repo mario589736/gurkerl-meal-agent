@@ -8,9 +8,9 @@ Ernährung: omnivor
 Tags: fest, weihnachten, tapas, heiligabend, nicht-wochenplan
 Meal-Prep: Heiligabend 24.12.2026, Reste am 25.12.
 
-Quelle/Grundlage: Hausmenü nach Marios Wunsch vom 11.12.2026. Patatas bravas, Gambas al ajillo und portugiesische Schokomousse als übliche Zubereitung, ohne einzelnes Blogrezept. Am 16.12.2026: Roastbeef etwa 1 kg zum Selbstkauf, dazu Koriander und Sojasauce. Zwei Flaschen alkoholfreien Wein hat Mario am 15.12.2026 selbst gekauft.
+Quelle/Grundlage: Hausmenü nach Marios Wunsch vom 11.12.2026. Patatas bravas, Gambas al ajillo und portugiesische Schokomousse als übliche Zubereitung, ohne einzelnes Blogrezept. Am 16.12.2026: Roastbeef etwa 1 kg zum Selbstkauf, dazu Koriander und Sojasauce. Zwei Flaschen hat Mario am 15.12.2026 selbst gekauft: Mayer Alkoholfrei Riesling und Mayer Alkoholfrei Prickelnd vom Weingut Mayer am Pfarrplatz.
 
-Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, Emi) plus eine kleine Reserve für den 25.12., nicht die üblichen 6 Portionen. Gesund- und 30-Minuten-Regel gelten für dieses Menü nicht, das hat Mario am 11.12.2026 so gesagt. Brot fürs Pan con tomate backt Mario selbst. Zum Wischen der Teller holt er am 24.12. zwei frische Baguettes bei der Bio-Bäckerei Öfferl, nicht bei Gurkerl. Getränke sind für Mario und Anka. Der Aperitif ist eine Flasche Mionetto Orange Spritz. Den Wein hat Mario am 15.12.2026 selbst gekauft, zwei Flaschen alkoholfreien Wein. Die Sorte hat er nicht genannt. Die Flaschen kommen nicht in den Gurkerl-Korb. Das Roastbeef kauft Mario in der Woche ab 21.12.2026 selbst: etwa 1 kg küchenfertige Beiried am Stück.
+Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, Emi) plus eine kleine Reserve für den 25.12., nicht die üblichen 6 Portionen. Gesund- und 30-Minuten-Regel gelten für dieses Menü nicht, das hat Mario am 11.12.2026 so gesagt. Brot fürs Pan con tomate backt Mario selbst. Zum Wischen der Teller holt er am 24.12. zwei frische Baguettes bei der Bio-Bäckerei Öfferl, nicht bei Gurkerl. Getränke sind für Mario und Anka. Der Aperitif ist eine Flasche Mionetto Orange Spritz. Den Wein hat Mario am 15.12.2026 selbst gekauft: eine Flasche Mayer Alkoholfrei Riesling und eine Flasche Mayer Alkoholfrei Prickelnd, beide vom Weingut Mayer am Pfarrplatz, entalkoholisiert mit Restalkohol unter 0,5 % vol. Die Flaschen kommen nicht in den Gurkerl-Korb. Das Roastbeef kauft Mario in der Woche ab 21.12.2026 selbst: etwa 1 kg küchenfertige Beiried am Stück.
 
 ## Zutaten
 
@@ -72,8 +72,9 @@ Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, E
 
 ### Getränke (Mario und Anka)
 - 1 Flasche Mionetto Orange Spritz Aperitivo alkoholfrei, 0,75 l. 90 % entalkoholisierter Wein, Bitternote von Chinin, Farbe aus Karamell, Apfel, Süßkartoffel und Karotte. 8,5 g Zucker pro 100 ml. Das ist der Aperitif, kein trockener Wein.
-- 2 Flaschen alkoholfreier Wein, von Mario am 15.12.2026 selbst gekauft. Die Sorte hat er nicht genannt. Nicht bei Gurkerl.
-- Den Mionetto kalt stellen. Die Weinflaschen rechtzeitig aus dem Kühlschrank nehmen, damit sie nicht eiskalt auf den Tisch kommen.
+- 1 Flasche Mayer Alkoholfrei Riesling, Weingut Mayer am Pfarrplatz, Wien, 0,75 l. Entalkoholisierter Riesling. Im Shop des Weinguts 0,4 % vol, am Datenblatt unter 0,5 % vol. Restzucker 33,1 g/l, Säure 6,7 g/l, damit lieblich. Steinobst, lebhafte Säure. Trinktemperatur 9 bis 11 °C. Von Mario am 15.12.2026 selbst gekauft. Nicht bei Gurkerl.
+- 1 Flasche Mayer Alkoholfrei Prickelnd, dasselbe Weingut, 0,75 l. Entalkoholisierter Schaumwein aus Österreich mit zugesetzter Kohlensäure, vom Weingut als Alternative zu Sekt beschrieben. Unter 0,5 % vol. Vor allem Grüner Veltliner, bei Wein & Co mit 15 % Riesling. Duft nach Muskat, Rose und Akazie. Restzucker etwa 44 bis 45 g/l, Säure etwa 6 g/l. Trinktemperatur 9 bis 11 °C. Von Mario am 15.12.2026 selbst gekauft. Nicht bei Gurkerl.
+- Mionetto und Prickelnd auf etwa 9 °C kühlen. Den Riesling so kalt stellen, dass er bei 9 bis 11 °C auf den Tisch kommt, nicht eiskalt.
 
 ### Brot zum Wischen
 - 2 frische Baguette Crousto von der Bio-Bäckerei Öfferl (etwa 400 g das Stück, Weizen mit etwas Roggen, ohne Nüsse und Kerne)
@@ -104,7 +105,7 @@ Eier gesamt: 5 (1 Eigelb für die Mayo, 4 Eier für die Mousse). Das Eiweiß vom
 12. Pan con tomate: Paradeiser reiben, Marios Brot toasten, mit Tomate, Olivenöl und Salz belegen. Knoblauch nur auf die Hälfte für Mario und Anka reiben.
 13. Baguette in Stücke schneiden und zum Wischen auf den Tisch stellen, fürs Garnelenöl, die Bravas-Sauce und die Pfannen.
 14. Oliven in eine Schüssel. Manchego rechtzeitig aus dem Kühlschrank, in Spalten schneiden. Die Rinde wird nicht mitgegessen. Die Koriander-Sojasauce zum Roastbeef auf den Tisch stellen.
-15. Mionetto und die beiden Weinflaschen auf den Tisch stellen. Nur für Mario und Anka. Den Mionetto kalt, den Wein nicht eiskalt.
+15. Mionetto, Prickelnd und Riesling auf den Tisch stellen. Nur für Mario und Anka. Mionetto und Prickelnd bei etwa 9 °C, den Riesling bei 9 bis 11 °C.
 
 ## Für Emi
 
@@ -139,13 +140,13 @@ Nicht vor dem 22.12.2026 in den Korb legen, damit Padrón und Kräuter frisch an
 
 Summe am 11.12.2026 ohne Wein und ohne Beiried: 16 Produkte, 22 Packungen, 75,41 €. Ohne die Eier: 72,09 €. Die zweite Koriander-Packung ist mit dem Stückpreis vom 11.12. gerechnet.
 
-Der Mayer Alkoholfrei (Gurkerl Nr. 38166) kommt nicht in den Korb. Er ist lieblich, etwa 29 g Restzucker pro Liter.
+Der Mayer Alkoholfrei als Cuvée (Gurkerl Nr. 38166, Grüner Veltliner, Riesling, Weißburgunder, Welschriesling) kommt nicht in den Korb. Das ist eine andere Flasche als die beiden, die Mario gekauft hat.
 
 Nicht bestellen, steht in der Vorratskammer: Olivenöl, Butter, Salz, Pfeffer, Chiliflocken, Senf, Zucker, Knoblauch, Zwiebeln, stückige Tomaten, Essig, Sojasauce. Brot fürs Pan con tomate backt Mario.
 
 Selbst kaufen, Woche ab 21.12.2026: etwa 1 kg küchenfertige Beiried am Stück. Richtwert vom 16.12.2026: als Hauptgang 250 g roh pro Person, mit vielen anderen Tellern 180 bis 220 g. Für drei Personen plus kalte Scheiben am 25.12. sind 800 g bis 1 kg passend. Die frühere Gurkerl-Packung Berger AMA Rind Beiried (Nr. 28458, ca. 1,16 kg, 35,37 € am 11.12.) kommt nicht in den Korb.
 
-Wein, Stand 16.12.2026: Mario hat am 15.12.2026 zwei Flaschen alkoholfreien Wein selbst gekauft. Sorte offen. Nicht in den Gurkerl-Korb. Die Suche bis 12.12.2026 bleibt als Notiz: Evil Twin bei nullkommawein.de lag bei 19,90 € plus 14 € Versand, 2 bis 8 Werktage. Ein österreichischer Händler mit der Flasche auf Lager war an dem Tag nicht belegt.
+Wein, Stand 16.12.2026: Mario hat am 15.12.2026 zwei Flaschen vom Weingut Mayer am Pfarrplatz selbst gekauft. Nicht in den Gurkerl-Korb. Mayer Alkoholfrei Riesling: entalkoholisierter Riesling, 0,4 % vol im Shop des Weinguts, Datenblatt 33,1 g Restzucker pro Liter, 6,7 g Säure, lieblich, Trinktemperatur 9 bis 11 °C. Mayer Alkoholfrei Prickelnd: entalkoholisierter Schaumwein, unter 0,5 % vol, Restzucker etwa 44 bis 45 g pro Liter, Trinktemperatur 9 bis 11 °C. Der Evil Twin vom 12.12.2026 fällt weg.
 
 Selbst holen am 24.12. vormittags: 2 Baguette Crousto bei Öfferl, Donauzentrum, Wagramer Straße 94. Shops dort nur 9:00 bis 13:00 Uhr. Quelle der Öffnungszeit: Westfield Donau Zentrum, Weihnachtszeiten 2026.
 
