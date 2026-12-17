@@ -46,4 +46,4 @@ Innerhalb von 2 Stunden in flache Boxen füllen und kühlen. Joghurt separat. Mi
 
 ## Notizen
 
-Ein Pack Feta reicht. Erst am Tisch drüber, dann bleibt er cremig. Das Gemüse liegt in einer Schicht, damit es röstet. Ist Paprika knapp, reicht eine Stück, die Zucchini füllen das Blech.
+Ein Pack Feta reicht. Erst am Tisch drüber, dann bleibt er cremig. Das Gemüse liegt in einer Schicht, damit es röstet. Ist Paprika knapp, reicht ein Stück, die Zucchini füllen das Blech.
