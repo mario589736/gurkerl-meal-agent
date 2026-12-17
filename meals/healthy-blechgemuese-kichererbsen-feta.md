@@ -2,40 +2,21 @@
 
 Portionen: 6
 Aufwand: niedrig
-Healthy: ja
+Healthy: nein
+Beliebt: nein
 Ernährung: vegetarisch
-Tags: healthy, vegetarisch, batch-cooking, ofen, ein-blech
-Meal-Prep: Abendessen + Mittagessen am Folgetag (warm oder kalt)
+Tags: abgeloest
+Meal-Prep: nicht mehr kochen
 
-Quelle: eigenes Rezept
+Quelle: abgelöst am 17.12.2026
 
-## Zutaten
+## Hinweis
 
-- 2 Dosen Kichererbsen (je ca. 400g; abgetropft)
-- 400g Feta (2 Pkg)
-- 400g Bulgur
-- 2 Zucchini
-- 3 Paprika (gemischt)
-- 2 rote Zwiebeln
-- 250g Cherrytomaten
-- 300g Naturjoghurt
-- 4 EL Olivenöl
-- 2 TL Paprikapulver, 1 TL Kreuzkümmel, 1 TL Oregano
-- Salz, Pfeffer
+Mario hat das Gericht am 17.12.2026 abgesetzt. Kichererbsen und viel Feta auf demselben Blech werden dampfig, 400g Feta sind zu viel Käse.
 
-## Zubereitung
+Stattdessen:
 
-1. Backofen auf 200°C Umluft vorheizen. Zwei Bleche mit Backpapier belegen.
-2. Zucchini, Paprika und rote Zwiebeln in mundgerechte Stücke schneiden. Kichererbsen abspülen und gut trocken tupfen.
-3. Gemüse, Kichererbsen und Cherrytomaten mit Olivenöl, Gewürzen und Salz mischen und auf beide Bleche verteilen.
-4. 20 Minuten backen. Feta grob zerbröseln, darüber verteilen und weitere 8 bis 10 Minuten backen.
-5. Währenddessen Bulgur nach Packungsangabe mit kochendem Salzwasser quellen lassen.
-6. Mit Bulgur und einem Löffel Joghurt servieren.
+- Blechgemüse: `meals/healthy-blechgemuese.md`
+- Kichererbsen extra: `meals/healthy-kichererbsen-linsen-pfanne.md`
 
-## Für Emi
-
-Bulgur, einige Gemüsestücke, Kichererbsen und Feta getrennt anbieten. Joghurt zum Dippen.
-
-## Aufbewahrung
-
-Innerhalb von 2 Stunden in flachen Boxen kühlen. Schmeckt mittags auch kalt wie ein Salat; sonst einmal vollständig erhitzen. Joghurt separat einpacken.
+Die alte Zubereitung steht hier nicht mehr.
