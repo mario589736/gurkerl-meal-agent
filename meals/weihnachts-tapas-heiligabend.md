@@ -8,7 +8,7 @@ Ernährung: omnivor
 Tags: fest, weihnachten, tapas, heiligabend, nicht-wochenplan
 Meal-Prep: Heiligabend 24.12.2026, Reste am 25.12.
 
-Quelle/Grundlage: Hausmenü nach Marios Wunsch vom 11.12.2026. Patatas bravas, Gambas al ajillo und portugiesische Schokomousse als übliche Zubereitung, ohne einzelnes Blogrezept. Am 16.12.2026: Roastbeef etwa 1 kg zum Selbstkauf, dazu Koriander und Sojasauce. Zwei Flaschen hat Mario am 15.12.2026 selbst gekauft: Mayer Alkoholfrei Riesling und Mayer Alkoholfrei Prickelnd vom Weingut Mayer am Pfarrplatz. Am 18.12.2026: Kartoffeln im Ofen statt frittiert, Olivenöl aus dem Vorrat, Sonnenblumenöl nur für die Mayo. Beiried mit Fettdeckel. Am 18.12.2026 nachmittags hat Mario das Niedertemperatur-Rezept von fleischglueck.de gewählt (Roastbeef im Ofen). Rosmarin und Dijonsenf sind zuhause. Thymian und Salbei kommen frisch dazu. Die Soja-Koriander-Sauce bleibt im Schälchen daneben. Ofenkartoffeln nach emmikochteinfach.de, angepasst an die Sauce, die schon im Menü steht. Am 18.12.2026 um 15:27 hat Mario die Gurkerl-Bestellung 1005935697 selbst abgeschickt, Lieferung am selben Abend zwischen 20 und 21 Uhr. Seine Korbänderungen bleiben: Crodino Rosso und San Pellegrino, ein Koriander, zwei Eierpackungen, eine Packung Rispenparadeiser. Mionetto ist nicht in der Bestellung.
+Quelle/Grundlage: Hausmenü nach Marios Wunsch vom 11.12.2026. Patatas bravas, Gambas al ajillo und portugiesische Schokomousse als übliche Zubereitung, ohne einzelnes Blogrezept. Am 16.12.2026: Roastbeef etwa 1 kg zum Selbstkauf, dazu Koriander und Sojasauce. Zwei Flaschen hat Mario am 15.12.2026 selbst gekauft: Mayer Alkoholfrei Riesling und Mayer Alkoholfrei Prickelnd vom Weingut Mayer am Pfarrplatz. Am 18.12.2026: Kartoffeln im Ofen statt frittiert, Olivenöl aus dem Vorrat, Sonnenblumenöl nur für die Mayo. Beiried mit Fettdeckel. Am 18.12.2026 nachmittags hat Mario das Niedertemperatur-Rezept von fleischglueck.de gewählt (Roastbeef im Ofen). Rosmarin und Dijonsenf sind zuhause. Thymian und Salbei kommen frisch dazu. Die Soja-Koriander-Sauce bleibt im Schälchen daneben. Ofenkartoffeln nach emmikochteinfach.de, angepasst an die Sauce, die schon im Menü steht. Am 18.12.2026 um 15:27 hat Mario die Gurkerl-Bestellung 1005935697 selbst abgeschickt, Lieferung am selben Abend zwischen 20 und 21 Uhr. Seine Korbänderungen bleiben: Crodino Rosso und San Pellegrino, ein Koriander, zwei Eierpackungen, eine Packung Rispenparadeiser. Mionetto ist nicht in der Bestellung. Eine zweite Packung BIO-Rispenparadeiser, 500 g, 3,59 €, liegt seit 18.12.2026 abends im neuen Gurkerl-Korb.
 
 Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, Emi) plus eine kleine Reserve für den 25.12., nicht die üblichen 6 Portionen. Gesund- und 30-Minuten-Regel gelten für dieses Menü nicht, das hat Mario am 11.12.2026 so gesagt. Brot fürs Pan con tomate backt Mario selbst. Zum Wischen der Teller holt er am 24.12. zwei frische Baguettes bei der Bio-Bäckerei Öfferl, nicht bei Gurkerl. Getränke sind für Mario und Anka. Der Aperitif ist Crodino Rosso, drei Flaschen zu 175 ml, dazu eine Flasche San Pellegrino 1 l. Beides hat Mario am 18.12.2026 in die Bestellung gelegt. Den Wein hat Mario am 15.12.2026 selbst gekauft: eine Flasche Mayer Alkoholfrei Riesling und eine Flasche Mayer Alkoholfrei Prickelnd, beide vom Weingut Mayer am Pfarrplatz, entalkoholisiert mit Restalkohol unter 0,5 % vol. Die Weinflaschen kommen nicht in den Gurkerl-Korb. Das Roastbeef kauft Mario in der Woche ab 21.12.2026 selbst: etwa 1 kg küchenfertige Beiried am Stück, Fettdeckel dran lassen.
 
@@ -33,11 +33,11 @@ Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, E
 - 2 Tassen Pimientos de Padrón
 - 3 EL Olivenöl (Vorrat)
 - Salz (Vorrat)
-- Am 18.12.2026 nicht in der Bestellung, die Tasse war ausverkauft.
+- Am 18.12.2026 nicht in der Bestellung und nicht im neuen Korb, die Tasse war ausverkauft, ohne Liefertermin.
 
 ### Chorizo
 - 200 g milde Brat-Chorizo
-- In der Bestellung vom 18.12.2026 liegt die Goikoa Grill-Chorizo, 200 g. Die milde El Pozo war ausverkauft.
+- In der Bestellung vom 18.12.2026 liegt die Goikoa Grill-Chorizo, 200 g. Die milde El Pozo war ausverkauft, voraussichtlich am 21.12.2026 wieder da. Keine zweite Chorizo im neuen Korb.
 
 ### Garnelen in Knoblauch
 - 450 g BIO-Garnelen, roh, geschält, tiefgekühlt (2 Packungen zu 225 g)
@@ -68,8 +68,8 @@ Mengen halbiert gegenüber dem Fleischglück-Rezept (dort 2 kg und 8 Portionen).
 
 ### Oliven, Pico de Gallo, Pan con tomate, Manchego
 - 350 g Kalamata-Oliven ohne Stein
-- 500 g reife Rispenparadeiser, eine Packung. Das ist die Menge in der Bestellung vom 18.12.2026. Für Pico (etwa 400 g) und Pan con tomate (etwa 250 g) wird das knapp.
-- 1 kleiner Teil einer Zwiebel (Vorrat), nur ins Extra-Schälchen
+- 1 kg reife Rispenparadeiser. Eine Packung 500 g ist in der Bestellung 1005935697. Die zweite Packung 500 g liegt seit 18.12.2026 abends im neuen Korb, 3,59 €. Davon Pico etwa 400 g, Pan con tomate etwa 250 g, der Rest für den 25.
+- 1 kleiner Teil einer Zwiebel (Vorrat), nur ins Extra-Schälchen. Keine Schalotten, keine rote Zwiebel, keine Frühlingszwiebel.
 - 1 Packung frischer Koriander, 20 g. Mario hat am 18.12.2026 eine Packung in der Bestellung gelassen. Davon etwa die Hälfte ins Pico, der Rest in die Roastbeef-Sauce.
 - 2 Limetten
 - Salz (Vorrat)
@@ -130,6 +130,8 @@ Mousse hält sich im Kühlschrank bis zum 25.12. Mayo wegen des rohen Eis ebenfa
 
 Bestellt am 18.12.2026 um 15:27, Bestellung 1005935697, Lieferung am 18.12. zwischen 20 und 21 Uhr. Nichts mehr in diese Bestellung legen, sie wird schon gepackt. Preise sind die der Bestellung.
 
+Neuer Korb am 18.12.2026 abends, sonst leer: 1 Packung BIO Rispenparadeiser, 500 g, Nr. 42201, 3,59 €. Mindestbestellwert fällt für die nächsten 4 Bestellungen in diesem Monat weg.
+
 | Produkt | Nr. | Menge | Preis | Für |
 |---|---|---|---|---|
 | Niedermayer's BIO-Erdäpfel festkochend, 1 kg | 7761 | 1 | 1,68 € | Patatas |
@@ -140,7 +142,7 @@ Bestellt am 18.12.2026 um 15:27, Bestellung 1005935697, Lieferung am 18.12. zwis
 | Alnatura BIO Garnelen, geschält, tiefgekühlt, 225 g | 11039 | 2 | 11,24 € | Gambas |
 | Alnatura BIO Kalamata Oliven ohne Stein, 350 g | 21104 | 1 | 3,59 € | Oliven |
 | Manchego semicurado DOP, 150 g | 32582 | 1 | 4,89 € | zum Teilen |
-| BIO Rispenparadeiser, 500 g | 42201 | 1 | 3,59 € | Pico und Pan con tomate, eine Packung |
+| BIO Rispenparadeiser, 500 g | 42201 | 1 | 3,59 € | in der Bestellung |
 | Altschachl Koriander, 20 g | 8134 | 1 | 2,19 € | Pico und Roastbeef-Sauce |
 | Altschachl Thymian, 20 g | 8138 | 1 | 2,29 € | Senfkruste |
 | Altschachl Salbei, 20 g | 8137 | 1 | 2,29 € | Senfkruste |
@@ -155,9 +157,11 @@ Bestellt am 18.12.2026 um 15:27, Bestellung 1005935697, Lieferung am 18.12. zwis
 
 Summe der Bestellung: 20 Positionen, Warenwert 69,96 €, Guthaben 10 €, Trinkgeld 2 €, zu zahlen 61,96 €.
 
-Pimientos de Padrón, Tasse (Nr. 49977): nicht in der Bestellung. Am 18.12.2026 um 15:00 ausverkauft, kein Liefertermin.
+Zusätzlich im neuen Korb, noch nicht bestellt: BIO Rispenparadeiser, 500 g, Nr. 42201, 1 Packung, 3,59 €.
 
-El Pozo Duroc Chorizo Sarta mild, 200 g (Nr. 30825, 3,59 €): am 18.12.2026 ausverkauft, voraussichtlich am 21.12. wieder da. In dieser Bestellung liegt die Goikoa.
+Pimientos de Padrón, Tasse (Nr. 49977): nicht in der Bestellung und nicht im neuen Korb. Am 18.12.2026 abends ausverkauft, kein Liefertermin.
+
+El Pozo Duroc Chorizo Sarta mild, 200 g (Nr. 30825, 3,59 €): am 18.12.2026 abends ausverkauft, voraussichtlich am 21.12.2026 wieder da. In der Bestellung liegt die Goikoa. Keine zweite Chorizo im neuen Korb.
 
 Der Mayer Alkoholfrei als Cuvée (Gurkerl Nr. 38166) kommt nicht in den Korb. Das ist eine andere Flasche als die beiden, die Mario gekauft hat.
 
