@@ -8,16 +8,16 @@ Ernährung: omnivor
 Tags: fest, weihnachten, tapas, heiligabend, nicht-wochenplan
 Meal-Prep: Heiligabend 24.12.2026, Reste am 25.12.
 
-Quelle/Grundlage: Hausmenü nach Marios Wunsch vom 11.12.2026. Patatas bravas, Gambas al ajillo und portugiesische Schokomousse als übliche Zubereitung, ohne einzelnes Blogrezept. Am 16.12.2026: Roastbeef etwa 1 kg zum Selbstkauf, dazu Koriander und Sojasauce. Zwei Flaschen hat Mario am 15.12.2026 selbst gekauft: Mayer Alkoholfrei Riesling und Mayer Alkoholfrei Prickelnd vom Weingut Mayer am Pfarrplatz. Am 18.12.2026: Kartoffeln im Ofen statt frittiert, Olivenöl aus dem Vorrat, Sonnenblumenöl nur für die Mayo. Beiried mit Fettdeckel. Am 18.12.2026 nachmittags hat Mario das Niedertemperatur-Rezept von fleischglueck.de gewählt (Roastbeef im Ofen). Rosmarin und Dijonsenf sind zuhause. Thymian und Salbei kommen frisch dazu. Die Soja-Koriander-Sauce bleibt im Schälchen daneben. Ofenkartoffeln nach emmikochteinfach.de, angepasst an die Sauce, die schon im Menü steht.
+Quelle/Grundlage: Hausmenü nach Marios Wunsch vom 11.12.2026. Patatas bravas, Gambas al ajillo und portugiesische Schokomousse als übliche Zubereitung, ohne einzelnes Blogrezept. Am 16.12.2026: Roastbeef etwa 1 kg zum Selbstkauf, dazu Koriander und Sojasauce. Zwei Flaschen hat Mario am 15.12.2026 selbst gekauft: Mayer Alkoholfrei Riesling und Mayer Alkoholfrei Prickelnd vom Weingut Mayer am Pfarrplatz. Am 18.12.2026: Kartoffeln im Ofen statt frittiert, Olivenöl aus dem Vorrat, Sonnenblumenöl nur für die Mayo. Beiried mit Fettdeckel. Am 18.12.2026 nachmittags hat Mario das Niedertemperatur-Rezept von fleischglueck.de gewählt (Roastbeef im Ofen). Rosmarin und Dijonsenf sind zuhause. Thymian und Salbei kommen frisch dazu. Die Soja-Koriander-Sauce bleibt im Schälchen daneben. Ofenkartoffeln nach emmikochteinfach.de, angepasst an die Sauce, die schon im Menü steht. Am 18.12.2026 um 15:27 hat Mario die Gurkerl-Bestellung 1005935697 selbst abgeschickt, Lieferung am selben Abend zwischen 20 und 21 Uhr. Seine Korbänderungen bleiben: Crodino Rosso und San Pellegrino, ein Koriander, zwei Eierpackungen, eine Packung Rispenparadeiser. Mionetto ist nicht in der Bestellung.
 
-Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, Emi) plus eine kleine Reserve für den 25.12., nicht die üblichen 6 Portionen. Gesund- und 30-Minuten-Regel gelten für dieses Menü nicht, das hat Mario am 11.12.2026 so gesagt. Brot fürs Pan con tomate backt Mario selbst. Zum Wischen der Teller holt er am 24.12. zwei frische Baguettes bei der Bio-Bäckerei Öfferl, nicht bei Gurkerl. Getränke sind für Mario und Anka. Der Aperitif ist eine Flasche Mionetto Orange Spritz. Den Wein hat Mario am 15.12.2026 selbst gekauft: eine Flasche Mayer Alkoholfrei Riesling und eine Flasche Mayer Alkoholfrei Prickelnd, beide vom Weingut Mayer am Pfarrplatz, entalkoholisiert mit Restalkohol unter 0,5 % vol. Die Flaschen kommen nicht in den Gurkerl-Korb. Das Roastbeef kauft Mario in der Woche ab 21.12.2026 selbst: etwa 1 kg küchenfertige Beiried am Stück, Fettdeckel dran lassen.
+Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, Emi) plus eine kleine Reserve für den 25.12., nicht die üblichen 6 Portionen. Gesund- und 30-Minuten-Regel gelten für dieses Menü nicht, das hat Mario am 11.12.2026 so gesagt. Brot fürs Pan con tomate backt Mario selbst. Zum Wischen der Teller holt er am 24.12. zwei frische Baguettes bei der Bio-Bäckerei Öfferl, nicht bei Gurkerl. Getränke sind für Mario und Anka. Der Aperitif ist Crodino Rosso, drei Flaschen zu 175 ml, dazu eine Flasche San Pellegrino 1 l. Beides hat Mario am 18.12.2026 in die Bestellung gelegt. Den Wein hat Mario am 15.12.2026 selbst gekauft: eine Flasche Mayer Alkoholfrei Riesling und eine Flasche Mayer Alkoholfrei Prickelnd, beide vom Weingut Mayer am Pfarrplatz, entalkoholisiert mit Restalkohol unter 0,5 % vol. Die Weinflaschen kommen nicht in den Gurkerl-Korb. Das Roastbeef kauft Mario in der Woche ab 21.12.2026 selbst: etwa 1 kg küchenfertige Beiried am Stück, Fettdeckel dran lassen.
 
 ## Zutaten
 
 ### Patatas bravas und Mayo
 - 1 kg festkochende Kartoffeln
 - 3 EL Olivenöl (Vorrat) fürs Blech
-- 200 ml Sonnenblumenöl für die Mayo. Die Flasche im Korb hat 1 l, der Rest bleibt im Haushalt. Im Vorrat steht Olivenöl, das in der Mayo bitter wird.
+- 200 ml Sonnenblumenöl für die Mayo. Die Flasche im Haushalt hat 1 l, der Rest bleibt. Im Vorrat steht Olivenöl, das in der Mayo bitter wird.
 - 1 Eigelb
 - 1 Zitrone (Saft von etwa einer halben)
 - 1 TL Senf (Vorrat)
@@ -33,9 +33,11 @@ Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, E
 - 2 Tassen Pimientos de Padrón
 - 3 EL Olivenöl (Vorrat)
 - Salz (Vorrat)
+- Am 18.12.2026 nicht in der Bestellung, die Tasse war ausverkauft.
 
 ### Chorizo
 - 200 g milde Brat-Chorizo
+- In der Bestellung vom 18.12.2026 liegt die Goikoa Grill-Chorizo, 200 g. Die milde El Pozo war ausverkauft.
 
 ### Garnelen in Knoblauch
 - 450 g BIO-Garnelen, roh, geschält, tiefgekühlt (2 Packungen zu 225 g)
@@ -55,7 +57,7 @@ Mengen halbiert gegenüber dem Fleischglück-Rezept (dort 2 kg und 8 Portionen).
 - etwa 5 g frischer Thymian, aus einer 20-g-Packung
 - 1 EL Dijonsenf (zuhause, Mario hat ihn)
 - Salz, Pfeffer (Vorrat). Wenig Salz auf die Kruste, die Sauce ist salzig.
-- 2 EL Sojasauce (Vorrat), etwa 15 g frischer Koriander und der Saft von einer halben Limette für das Schälchen neben den Scheiben
+- 2 EL Sojasauce (Vorrat), frischer Koriander aus der einen 20-g-Packung und der Saft von einer halben Limette für das Schälchen neben den Scheiben. Die Packung teilt sich mit dem Pico.
 
 ### Portugiesische Schokomousse (6 kleine Gläser)
 - 200 g Zartbitterschokolade, 70 %
@@ -66,9 +68,9 @@ Mengen halbiert gegenüber dem Fleischglück-Rezept (dort 2 kg und 8 Portionen).
 
 ### Oliven, Pico de Gallo, Pan con tomate, Manchego
 - 350 g Kalamata-Oliven ohne Stein
-- 1 kg reife Rispenparadeiser (Pico etwa 400 g, Pan con tomate etwa 250 g, Rest für den 25.)
+- 500 g reife Rispenparadeiser, eine Packung. Das ist die Menge in der Bestellung vom 18.12.2026. Für Pico (etwa 400 g) und Pan con tomate (etwa 250 g) wird das knapp.
 - 1 kleiner Teil einer Zwiebel (Vorrat), nur ins Extra-Schälchen
-- 1 Bund frischer Koriander, etwa 40 g (zwei Packungen zu 20 g). Etwa die Hälfte ins Pico, etwa 15 g in die Roastbeef-Sauce.
+- 1 Packung frischer Koriander, 20 g. Mario hat am 18.12.2026 eine Packung in der Bestellung gelassen. Davon etwa die Hälfte ins Pico, der Rest in die Roastbeef-Sauce.
 - 2 Limetten
 - Salz (Vorrat)
 - Brot von Mario, fürs Pan con tomate
@@ -77,10 +79,11 @@ Mengen halbiert gegenüber dem Fleischglück-Rezept (dort 2 kg und 8 Portionen).
 - 150 g Manchego
 
 ### Getränke (Mario und Anka)
-- 1 Flasche Mionetto Orange Spritz Aperitivo alkoholfrei, 0,75 l. 90 % entalkoholisierter Wein, Bitternote von Chinin, Farbe aus Karamell, Apfel, Süßkartoffel und Karotte. 8,5 g Zucker pro 100 ml. Das ist der Aperitif, kein trockener Wein.
+- 1 Packung Crodino Rosso Aperitif alkoholfrei, 3 Flaschen zu 175 ml, zusammen 0,525 l. Gurkerl Nr. 33086, 7,25 €. Das ist der Aperitif. Mario hat ihn am 18.12.2026 selbst in die Bestellung gelegt.
+- 1 Flasche San Pellegrino Mineralwasser, 1 l, Einweg mit Pfand. Gurkerl Nr. 41487, in der Bestellung 1,54 € inklusive Pfand.
 - 1 Flasche Mayer Alkoholfrei Riesling, Weingut Mayer am Pfarrplatz, Wien, 0,75 l. Entalkoholisierter Riesling. Im Shop des Weinguts 0,4 % vol, am Datenblatt unter 0,5 % vol. Restzucker 33,1 g/l, Säure 6,7 g/l, damit lieblich. Steinobst, lebhafte Säure. Trinktemperatur 9 bis 11 °C. Von Mario am 15.12.2026 selbst gekauft. Nicht bei Gurkerl.
 - 1 Flasche Mayer Alkoholfrei Prickelnd, dasselbe Weingut, 0,75 l. Entalkoholisierter Schaumwein aus Österreich mit zugesetzter Kohlensäure, vom Weingut als Alternative zu Sekt beschrieben. Unter 0,5 % vol. Vor allem Grüner Veltliner, bei Wein & Co mit 15 % Riesling. Duft nach Muskat, Rose und Akazie. Restzucker etwa 44 bis 45 g/l, Säure etwa 6 g/l. Trinktemperatur 9 bis 11 °C. Von Mario am 15.12.2026 selbst gekauft. Nicht bei Gurkerl.
-- Mionetto und Prickelnd auf etwa 9 °C kühlen. Den Riesling so kalt stellen, dass er bei 9 bis 11 °C auf den Tisch kommt, nicht eiskalt.
+- Crodino, Prickelnd und San Pellegrino auf etwa 9 °C kühlen. Den Riesling so kalt stellen, dass er bei 9 bis 11 °C auf den Tisch kommt, nicht eiskalt.
 
 ### Brot zum Wischen
 - 2 frische Baguette Crousto von der Bio-Bäckerei Öfferl (etwa 400 g das Stück, Weizen mit etwas Roggen, ohne Nüsse und Kerne)
@@ -88,7 +91,7 @@ Mengen halbiert gegenüber dem Fleischglück-Rezept (dort 2 kg und 8 Portionen).
 - Filiale: Wagramer Straße 94, Donauzentrum, 1220 Wien. Das Center hat am 24.12.2026 für Shops nur 9:00 bis 13:00 Uhr offen.
 - Das Baguette de Vino hat Nüsse und Kerne und eignet sich zum Wischen schlecht.
 
-Eier gesamt: 5 (1 Eigelb für die Mayo, 4 Eier für die Mousse). Das Eiweiß vom Mayo-Ei kann in die Mousse oder bleibt fürs Frühstück.
+Eier gesamt: 5 (1 Eigelb für die Mayo, 4 Eier für die Mousse). In der Bestellung vom 18.12.2026 liegen zwei 10er-Packungen, das hat Mario so gelassen. Das Eiweiß vom Mayo-Ei kann in die Mousse oder bleibt fürs Frühstück.
 
 ## Zubereitung
 
@@ -106,14 +109,14 @@ Uhr, wenn ihr um 18:00 esst: Fleisch so legen, dass es gegen 17:00 die 52 °C ha
 
 ### Kurz vor dem Essen
 7. Kartoffeln schälen und in Würfel von etwa 1,5 bis 2 cm schneiden. Mit kaltem Wasser bedecken, salzen, optional 1 TL Natron oder Backpulver dazu. Ab dem Siedepunkt 8 Minuten kochen, abgießen, abdampfen und im Sieb einmal schütteln. Mit 3 EL Olivenöl, 1 TL geräuchertem Paprika und Salz mischen. Auf ein Blech verteilen, nicht stapeln. 25 bis 30 Minuten bei 200 °C Umluft, einmal wenden. Das Vorkochen geht, während das Fleisch im 80-Grad-Ofen liegt. Mayo und Sauce daneben stellen.
-8. Padrón trocken tupfen, in Olivenöl braten, bis die Haut Blasen wirft, salzen. Einzelne Schoten sind sehr scharf.
+8. Padrón trocken tupfen, in Olivenöl braten, bis die Haut Blasen wirft, salzen. Einzelne Schoten sind sehr scharf. Nur wenn welche im Haus sind.
 9. Chorizo in Scheiben, in der trockenen Pfanne im eigenen Fett 3 bis 4 Minuten braten.
 10. Garnelen auftauen, abspülen und trocken tupfen. Olivenöl mit Knoblauchscheiben kurz erwärmen, Garnelen von jeder Seite etwa 2 Minuten braten, mit Petersilie und Salz fertig machen. Chili erst am Tisch.
 11. Pico: Paradeiser würfeln, Koriander hacken, mit Limettensaft und Salz mischen. Zwiebel und Chili in ein eigenes Schälchen.
 12. Pan con tomate: Paradeiser reiben, Marios Brot toasten, mit Tomate, Olivenöl und Salz belegen. Knoblauch nur auf die Hälfte für Mario und Anka reiben.
 13. Baguette in Stücke schneiden und zum Wischen auf den Tisch stellen, fürs Garnelenöl, die Bravas-Sauce und die Pfannen.
 14. Oliven in eine Schüssel. Manchego rechtzeitig aus dem Kühlschrank, in Spalten schneiden. Die Rinde wird nicht mitgegessen. Die Koriander-Sojasauce zum Roastbeef auf den Tisch stellen.
-15. Mionetto, Prickelnd und Riesling auf den Tisch stellen. Nur für Mario und Anka. Mionetto und Prickelnd bei etwa 9 °C, den Riesling bei 9 bis 11 °C.
+15. Crodino, San Pellegrino, Prickelnd und Riesling auf den Tisch stellen. Nur für Mario und Anka. Crodino, San Pellegrino und Prickelnd bei etwa 9 °C, den Riesling bei 9 bis 11 °C.
 
 ## Für Emi
 
@@ -121,40 +124,46 @@ Kartoffeln mit Mayo. Bravas-Sauce, Chili und die einzelne scharfe Padrón bleibe
 
 ## Aufbewahrung
 
-Mousse hält sich im Kühlschrank bis zum 25.12. Mayo wegen des rohen Eis ebenfalls nur bis zum nächsten Tag. Roastbeef nach dem Aufschneiden kühlen und am 25. kalt essen. Ofenkartoffeln am 25. kurz bei 200 °C aufbacken. Garnelen-Reste einmal gründlich erhitzen und nicht wieder einfrieren. Baguette vom 24. ist am 25. nur noch zum Toasten gut. Angebrochene Flaschen am 25. noch trinken, den Mionetto innerhalb von ein paar Tagen.
+Mousse hält sich im Kühlschrank bis zum 25.12. Mayo wegen des rohen Eis ebenfalls nur bis zum nächsten Tag. Roastbeef nach dem Aufschneiden kühlen und am 25. kalt essen. Ofenkartoffeln am 25. kurz bei 200 °C aufbacken. Garnelen-Reste einmal gründlich erhitzen und nicht wieder einfrieren. Baguette vom 24. ist am 25. nur noch zum Toasten gut. Angebrochene Flaschen am 25. noch trinken. Kräuter, Petersilie und Koriander kommen am 18.12. abends an. Bis zum 24.12. Stiele ins Wasser, Tüte locker darüber, in den Kühlschrank.
 
 ## Einkauf Gurkerl
 
-Nicht vor dem 22.12.2026 in den Korb legen, damit Padrón und Kräuter frisch ankommen. Vorher den Korb prüfen: Ankas Wocheneinkauf ab 21.12. nicht anrühren und nichts doppelt hineinlegen. Preise sind Xtra-Preise vom 11.12.2026 und werden beim Befüllen neu gelesen. Die Baguettes, die zwei Weinflaschen und das Beiried kommen nicht in diesen Korb. Rosmarin und Dijonsenf kommen nicht in den Korb, die hat Mario.
+Bestellt am 18.12.2026 um 15:27, Bestellung 1005935697, Lieferung am 18.12. zwischen 20 und 21 Uhr. Nichts mehr in diese Bestellung legen, sie wird schon gepackt. Preise sind die der Bestellung.
 
 | Produkt | Nr. | Menge | Preis | Für |
 |---|---|---|---|---|
-| Niedermayer's BIO-Erdäpfel festkochend, 1 kg | 7761 | 1 | 2,33 € | Patatas, Favorit |
-| Kotányi Paprika geräuchert, 70 g | 46247 | 1 | 2,99 € | Bravas-Sauce und eine Prise auf die Ofenkartoffeln |
+| Niedermayer's BIO-Erdäpfel festkochend, 1 kg | 7761 | 1 | 1,68 € | Patatas |
+| Kotányi Paprika geräuchert, 70 g | 46247 | 1 | 3,09 € | Bravas-Sauce und eine Prise auf die Ofenkartoffeln |
 | Kitchin Sonnenblumenöl, 1 l | 33070 | 1 | 2,11 € | Mayo, etwa 200 ml. Der Rest bleibt im Haushalt |
 | Alnatura BIO Feine Bitterschokolade 70 %, 100 g | 10505 | 2 | 5,56 € | Mousse |
-| Nest Ei Eier aus Freilandhaltung M, 10er | 45667 | 1 | 3,32 € | Mayo und Mousse, nur wenn Ankas Woche keine 5 Eier übrig lässt |
-| Pimentos de Padron Tasse | 49977 | 2 | 6,38 € | Padrón. Am 11.12. ausverkauft, Nachschub damals für denselben Tag erwartet. Gewicht steht nicht dabei, Favorit im Repo ist 200 g. Beim Korb prüfen, ob eine Tasse reicht |
-| El Pozo Duroc Chorizo Sarta mild, 200 g | 30825 | 1 | 3,59 € | nur Erwachsene |
+| Nest Ei Eier aus Freilandhaltung M, 10er | 45667 | 2 | 6,64 € | Mayo und Mousse. Mario hat zwei Packungen so gelassen |
 | Alnatura BIO Garnelen, geschält, tiefgekühlt, 225 g | 11039 | 2 | 11,24 € | Gambas |
-| Alnatura BIO Kalamata Oliven ohne Stein, 350 g | 21104 | 1 | 3,73 € | Favorit |
+| Alnatura BIO Kalamata Oliven ohne Stein, 350 g | 21104 | 1 | 3,59 € | Oliven |
 | Manchego semicurado DOP, 150 g | 32582 | 1 | 4,89 € | zum Teilen |
-| BIO Rispenparadeiser, 500 g | 42201 | 2 | 7,18 € | Pico und Pan con tomate |
-| Altschachl Koriander, 20 g | 8134 | 2 | 4,38 € | Pico und Roastbeef-Sauce, Favorit für roh. Preis vom 11.12. war 2,19 € pro Packung |
-| Altschachl Thymian, 20 g | 8138 | 1 | 2,29 € | Senfkruste, Stand 18.12.2026 |
-| Altschachl Salbei, 20 g | 8137 | 1 | 2,29 € | Senfkruste, Stand 18.12.2026 |
+| BIO Rispenparadeiser, 500 g | 42201 | 1 | 3,59 € | Pico und Pan con tomate, eine Packung |
+| Altschachl Koriander, 20 g | 8134 | 1 | 2,19 € | Pico und Roastbeef-Sauce |
+| Altschachl Thymian, 20 g | 8138 | 1 | 2,29 € | Senfkruste |
+| Altschachl Salbei, 20 g | 8137 | 1 | 2,29 € | Senfkruste |
 | BIO Limette, lose | 30145 | 2 | 1,18 € | Pico und Roastbeef-Sauce |
 | Petersilie frisch, im Bund, 30 g | 7743 | 1 | 0,99 € | Garnelen |
-| Zitrone, lose | 24243 | 1 | 0,99 € | Mayo. BIO nur als 500-g-Netz |
-| Mionetto Orange Spritz Aperitivo alkoholfrei, 0,75 l | 47652 | 1 | 14,55 € | Aperitif für Mario und Anka |
+| Zitrone, lose | 24243 | 1 | 0,99 € | Mayo |
+| Crodino Rosso Aperitif alkoholfrei, 3x175 ml | 33086 | 1 | 7,25 € | Aperitif |
+| San Pellegrino Mineralwasser 1 l, Einweg mit Pfand | 41487 | 1 | 1,54 € | dazu |
+| Goikoa spanische Grill Chorizo, 200 g | 8844 | 1 | 4,19 € | Ersatz für die milde El Pozo |
+| BIO Apfel Gala, Tasse, 4 Stk | 20345 | 1 | 2,69 € | von Mario in derselben Bestellung |
+| Kärntnermilch BIO Wiesenmilch Vollmilch 3,5 %, 1 l | 25106 | 1 | 1,97 € | von Mario in derselben Bestellung |
 
-Summe am 11.12.2026 ohne Wein und ohne Beiried: 16 Produkte, 22 Packungen, 75,41 €. Ohne die Eier: 72,09 €. Die zweite Koriander-Packung ist mit dem Stückpreis vom 11.12. gerechnet. Thymian und Salbei sind am 18.12.2026 dazugekommen, je 2,29 €.
+Summe der Bestellung: 20 Positionen, Warenwert 69,96 €, Guthaben 10 €, Trinkgeld 2 €, zu zahlen 61,96 €.
 
-Der Mayer Alkoholfrei als Cuvée (Gurkerl Nr. 38166, Grüner Veltliner, Riesling, Weißburgunder, Welschriesling) kommt nicht in den Korb. Das ist eine andere Flasche als die beiden, die Mario gekauft hat.
+Pimientos de Padrón, Tasse (Nr. 49977): nicht in der Bestellung. Am 18.12.2026 um 15:00 ausverkauft, kein Liefertermin.
+
+El Pozo Duroc Chorizo Sarta mild, 200 g (Nr. 30825, 3,59 €): am 18.12.2026 ausverkauft, voraussichtlich am 21.12. wieder da. In dieser Bestellung liegt die Goikoa.
+
+Der Mayer Alkoholfrei als Cuvée (Gurkerl Nr. 38166) kommt nicht in den Korb. Das ist eine andere Flasche als die beiden, die Mario gekauft hat.
 
 Nicht bestellen, steht in der Vorratskammer: Olivenöl, Butter, Salz, Pfeffer, Chiliflocken, Senf, Zucker, Knoblauch, Zwiebeln, stückige Tomaten, Essig, Sojasauce. Brot fürs Pan con tomate backt Mario. Die Ofenkartoffeln nehmen 3 EL von diesem Olivenöl. Rosmarin und Dijonsenf hat Mario zuhause.
 
-Selbst kaufen, Woche ab 21.12.2026: etwa 1 kg küchenfertige Beiried am Stück, Fettdeckel dran lassen. Die Beiried ist das Roastbeef, die äußere Lende. Das Filet heißt Lungenbraten, liegt innen darunter und ist mager. Für Niedertemperatur ist die Beiried mit Fettkappe das passendere Stück. Fehlt sie, Rostbraten am Stück, gleiche Menge. Richtwert vom 16.12.2026: als Hauptgang 250 g roh pro Person, mit vielen anderen Tellern 180 bis 220 g. Für drei Personen plus kalte Scheiben am 25.12. sind 800 g bis 1 kg passend. Die frühere Gurkerl-Packung Berger AMA Rind Beiried (Nr. 28458, ca. 1,16 kg, 35,37 € am 11.12.) kommt nicht in den Korb.
+Selbst kaufen, Woche ab 21.12.2026: etwa 1 kg küchenfertige Beiried am Stück, Fettdeckel dran lassen. Die Beiried ist das Roastbeef, die äußere Lende. Das Filet heißt Lungenbraten, liegt innen darunter und ist mager. Für Niedertemperatur ist die Beiried mit Fettkappe das passendere Stück. Fehlt sie, Rostbraten am Stück, gleiche Menge. Richtwert vom 16.12.2026: als Hauptgang 250 g roh pro Person, mit vielen anderen Tellern 180 bis 220 g. Für drei Personen plus kalte Scheiben am 25.12. sind 800 g bis 1 kg passend.
 
 Wein, Stand 16.12.2026: Mario hat am 15.12.2026 zwei Flaschen vom Weingut Mayer am Pfarrplatz selbst gekauft. Nicht in den Gurkerl-Korb. Mayer Alkoholfrei Riesling: entalkoholisierter Riesling, 0,4 % vol im Shop des Weinguts, Datenblatt 33,1 g Restzucker pro Liter, 6,7 g Säure, lieblich, Trinktemperatur 9 bis 11 °C. Mayer Alkoholfrei Prickelnd: entalkoholisierter Schaumwein, unter 0,5 % vol, Restzucker etwa 44 bis 45 g pro Liter, Trinktemperatur 9 bis 11 °C. Der Evil Twin vom 12.12.2026 fällt weg.
 
