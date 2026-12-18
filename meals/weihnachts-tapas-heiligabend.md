@@ -8,15 +8,16 @@ Ernährung: omnivor
 Tags: fest, weihnachten, tapas, heiligabend, nicht-wochenplan
 Meal-Prep: Heiligabend 24.12.2026, Reste am 25.12.
 
-Quelle/Grundlage: Hausmenü nach Marios Wunsch vom 11.12.2026. Patatas bravas, Gambas al ajillo und portugiesische Schokomousse als übliche Zubereitung, ohne einzelnes Blogrezept. Am 16.12.2026: Roastbeef etwa 1 kg zum Selbstkauf, dazu Koriander und Sojasauce. Zwei Flaschen hat Mario am 15.12.2026 selbst gekauft: Mayer Alkoholfrei Riesling und Mayer Alkoholfrei Prickelnd vom Weingut Mayer am Pfarrplatz.
+Quelle/Grundlage: Hausmenü nach Marios Wunsch vom 11.12.2026. Patatas bravas, Gambas al ajillo und portugiesische Schokomousse als übliche Zubereitung, ohne einzelnes Blogrezept. Am 16.12.2026: Roastbeef etwa 1 kg zum Selbstkauf, dazu Koriander und Sojasauce. Zwei Flaschen hat Mario am 15.12.2026 selbst gekauft: Mayer Alkoholfrei Riesling und Mayer Alkoholfrei Prickelnd vom Weingut Mayer am Pfarrplatz. Am 18.12.2026: Kartoffeln im Ofen statt frittiert, Olivenöl aus dem Vorrat, Sonnenblumenöl nur für die Mayo. Beiried mit Fettdeckel, Niedertemperatur bei 80 °C. Ofenmethode nach emmikochteinfach.de, angepasst an die Sauce, die schon im Menü steht.
 
-Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, Emi) plus eine kleine Reserve für den 25.12., nicht die üblichen 6 Portionen. Gesund- und 30-Minuten-Regel gelten für dieses Menü nicht, das hat Mario am 11.12.2026 so gesagt. Brot fürs Pan con tomate backt Mario selbst. Zum Wischen der Teller holt er am 24.12. zwei frische Baguettes bei der Bio-Bäckerei Öfferl, nicht bei Gurkerl. Getränke sind für Mario und Anka. Der Aperitif ist eine Flasche Mionetto Orange Spritz. Den Wein hat Mario am 15.12.2026 selbst gekauft: eine Flasche Mayer Alkoholfrei Riesling und eine Flasche Mayer Alkoholfrei Prickelnd, beide vom Weingut Mayer am Pfarrplatz, entalkoholisiert mit Restalkohol unter 0,5 % vol. Die Flaschen kommen nicht in den Gurkerl-Korb. Das Roastbeef kauft Mario in der Woche ab 21.12.2026 selbst: etwa 1 kg küchenfertige Beiried am Stück.
+Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, Emi) plus eine kleine Reserve für den 25.12., nicht die üblichen 6 Portionen. Gesund- und 30-Minuten-Regel gelten für dieses Menü nicht, das hat Mario am 11.12.2026 so gesagt. Brot fürs Pan con tomate backt Mario selbst. Zum Wischen der Teller holt er am 24.12. zwei frische Baguettes bei der Bio-Bäckerei Öfferl, nicht bei Gurkerl. Getränke sind für Mario und Anka. Der Aperitif ist eine Flasche Mionetto Orange Spritz. Den Wein hat Mario am 15.12.2026 selbst gekauft: eine Flasche Mayer Alkoholfrei Riesling und eine Flasche Mayer Alkoholfrei Prickelnd, beide vom Weingut Mayer am Pfarrplatz, entalkoholisiert mit Restalkohol unter 0,5 % vol. Die Flaschen kommen nicht in den Gurkerl-Korb. Das Roastbeef kauft Mario in der Woche ab 21.12.2026 selbst: etwa 1 kg küchenfertige Beiried am Stück, Fettdeckel dran lassen.
 
 ## Zutaten
 
 ### Patatas bravas und Mayo
 - 1 kg festkochende Kartoffeln
-- 1 l Sonnenblumenöl zum Frittieren und für die Mayo (davon etwa 200 ml für die Mayo)
+- 3 EL Olivenöl (Vorrat) fürs Blech
+- 200 ml Sonnenblumenöl für die Mayo. Die Flasche im Korb hat 1 l, der Rest bleibt im Haushalt. Im Vorrat steht Olivenöl, das in der Mayo bitter wird.
 - 1 Eigelb
 - 1 Zitrone (Saft von etwa einer halben)
 - 1 TL Senf (Vorrat)
@@ -26,6 +27,7 @@ Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, E
 - 2 TL geräuchertes Paprikapulver
 - 1 Prise Chiliflocken (Vorrat, nur in die Sauce)
 - 1 TL Essig (Vorrat)
+- optional 1 TL Natron oder Backpulver ins Kochwasser, nur wenn es im Haus ist
 
 ### Pimientos de Padrón
 - 2 Tassen Pimientos de Padrón
@@ -44,7 +46,7 @@ Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, E
 - Chiliflocken am Tisch (Vorrat)
 
 ### Roastbeef
-- etwa 1 kg Beiried am Stück, küchenfertig. Mario kauft sie in der Woche ab 21.12.2026 selbst, nicht bei Gurkerl. Ein kompaktes Stück, keine Steaks. 800 g gehen auch, wenn das Stück dick ist. Über 1 kg braucht ihr für diesen Abend nicht.
+- etwa 1 kg Beiried am Stück, küchenfertig, Fettdeckel dran lassen. Mario kauft sie in der Woche ab 21.12.2026 selbst, nicht bei Gurkerl. Ein kompaktes Stück, keine Steaks. 800 g gehen auch, wenn das Stück dick ist. Über 1 kg braucht ihr für diesen Abend nicht. Die Beiried ist das Roastbeef, die äußere Lende. Das Filet heißt beim Fleischer Lungenbraten und ist ein anderes Stück. Fehlt die Beiried, geht Rostbraten am Stück in derselben Menge, ebenfalls mit Fett.
 - Salz, Pfeffer (Vorrat). Nur mäßig salzen, die Sauce ist salzig.
 - 1 EL Olivenöl zum Anbraten (Vorrat)
 - 2 EL Sojasauce (Vorrat)
@@ -93,11 +95,11 @@ Eier gesamt: 5 (1 Eigelb für die Mayo, 4 Eier für die Mousse). Das Eiweiß vom
 4. Zwei Baguette Crousto bei Öfferl im Donauzentrum holen, zwischen 9 und 13 Uhr. In ein Tuch einschlagen, damit die Kruste hält.
 
 ### Nachmittag
-5. Beiried eine Stunde vor dem Braten aus dem Kühlschrank nehmen, trocken tupfen, mäßig salzen und pfeffern. Die Sojasauce bleibt bis zum Servieren weg, in der heißen Pfanne brennt sie an.
-6. In der Pfanne rundum scharf anbraten. Danach bei 160 °C Ober- und Unterhitze backen, bis die Kerntemperatur 52 bis 54 °C zeigt. Bei etwa 1 kg dauert das nach dem Anbraten ungefähr 25 bis 40 Minuten, je nach Dicke. 15 bis 20 Minuten ruhen lassen, erst dann dünn aufschneiden. Sauce: 2 EL Sojasauce, den gehackten Koriander und den Saft von einer halben Limette verrühren. In ein kleines Schälchen neben die Scheiben stellen.
+5. Beiried eine Stunde vor dem Braten aus dem Kühlschrank nehmen, trocken tupfen. Fettdeckel dran lassen, nur grobe Sehnen abnehmen. Mäßig salzen und pfeffern. Die Sojasauce bleibt bis zum Servieren weg, in der heißen Pfanne brennt sie an.
+6. In der Pfanne rundum scharf anbraten. Danach bei 80 °C Ober- und Unterhitze garen, bis die Kerntemperatur 52 bis 54 °C zeigt. Bei etwa 1 kg dauert das nach dem Anbraten ungefähr 1,5 bis 2,5 Stunden, je nach Dicke. Das Thermometer entscheidet. 15 bis 20 Minuten ruhen lassen, erst dann dünn aufschneiden. Sauce: 2 EL Sojasauce, den gehackten Koriander und den Saft von einer halben Limette verrühren. In ein kleines Schälchen neben die Scheiben stellen.
 
 ### Kurz vor dem Essen
-7. Kartoffeln in grobe Stücke schneiden, kalt abspülen und gut trocknen. Öl heiß, aber nicht rauchend. Portionsweise goldbraun frittieren, auf Küchenpapier, sofort salzen. Mayo und Sauce daneben stellen.
+7. Kartoffeln schälen und in Würfel von etwa 1,5 bis 2 cm schneiden. Mit kaltem Wasser bedecken, salzen, optional 1 TL Natron oder Backpulver dazu. Ab dem Siedepunkt 8 Minuten kochen, abgießen, abdampfen und im Sieb einmal schütteln. Mit 3 EL Olivenöl, 1 TL geräuchertem Paprika und Salz mischen. Auf ein Blech verteilen, nicht stapeln. 25 bis 30 Minuten bei 200 °C Umluft, einmal wenden. Mayo und Sauce daneben stellen.
 8. Padrón trocken tupfen, in Olivenöl braten, bis die Haut Blasen wirft, salzen. Einzelne Schoten sind sehr scharf.
 9. Chorizo in Scheiben, in der trockenen Pfanne im eigenen Fett 3 bis 4 Minuten braten.
 10. Garnelen auftauen, abspülen und trocken tupfen. Olivenöl mit Knoblauchscheiben kurz erwärmen, Garnelen von jeder Seite etwa 2 Minuten braten, mit Petersilie und Salz fertig machen. Chili erst am Tisch.
@@ -113,7 +115,7 @@ Kartoffeln mit Mayo. Bravas-Sauce, Chili und die einzelne scharfe Padrón bleibe
 
 ## Aufbewahrung
 
-Mousse hält sich im Kühlschrank bis zum 25.12. Mayo wegen des rohen Eis ebenfalls nur bis zum nächsten Tag. Roastbeef nach dem Aufschneiden kühlen und am 25. kalt essen. Frittierte Kartoffeln nicht aufwärmen. Garnelen-Reste einmal gründlich erhitzen und nicht wieder einfrieren. Baguette vom 24. ist am 25. nur noch zum Toasten gut. Angebrochene Flaschen am 25. noch trinken, den Mionetto innerhalb von ein paar Tagen.
+Mousse hält sich im Kühlschrank bis zum 25.12. Mayo wegen des rohen Eis ebenfalls nur bis zum nächsten Tag. Roastbeef nach dem Aufschneiden kühlen und am 25. kalt essen. Ofenkartoffeln am 25. kurz bei 200 °C aufbacken. Garnelen-Reste einmal gründlich erhitzen und nicht wieder einfrieren. Baguette vom 24. ist am 25. nur noch zum Toasten gut. Angebrochene Flaschen am 25. noch trinken, den Mionetto innerhalb von ein paar Tagen.
 
 ## Einkauf Gurkerl
 
@@ -122,8 +124,8 @@ Nicht vor dem 22.12.2026 in den Korb legen, damit Padrón und Kräuter frisch an
 | Produkt | Nr. | Menge | Preis | Für |
 |---|---|---|---|---|
 | Niedermayer's BIO-Erdäpfel festkochend, 1 kg | 7761 | 1 | 2,33 € | Patatas, Favorit |
-| Kotányi Paprika geräuchert, 70 g | 46247 | 1 | 2,99 € | Bravas-Sauce |
-| Kitchin Sonnenblumenöl, 1 l | 33070 | 1 | 2,11 € | Frittieren und Mayo |
+| Kotányi Paprika geräuchert, 70 g | 46247 | 1 | 2,99 € | Bravas-Sauce und eine Prise auf die Ofenkartoffeln |
+| Kitchin Sonnenblumenöl, 1 l | 33070 | 1 | 2,11 € | Mayo, etwa 200 ml. Der Rest bleibt im Haushalt |
 | Alnatura BIO Feine Bitterschokolade 70 %, 100 g | 10505 | 2 | 5,56 € | Mousse |
 | Nest Ei Eier aus Freilandhaltung M, 10er | 45667 | 1 | 3,32 € | Mayo und Mousse, nur wenn Ankas Woche keine 5 Eier übrig lässt |
 | Pimentos de Padron Tasse | 49977 | 2 | 6,38 € | Padrón. Am 11.12. ausverkauft, Nachschub damals für denselben Tag erwartet. Gewicht steht nicht dabei, Favorit im Repo ist 200 g. Beim Korb prüfen, ob eine Tasse reicht |
@@ -142,12 +144,12 @@ Summe am 11.12.2026 ohne Wein und ohne Beiried: 16 Produkte, 22 Packungen, 75,41
 
 Der Mayer Alkoholfrei als Cuvée (Gurkerl Nr. 38166, Grüner Veltliner, Riesling, Weißburgunder, Welschriesling) kommt nicht in den Korb. Das ist eine andere Flasche als die beiden, die Mario gekauft hat.
 
-Nicht bestellen, steht in der Vorratskammer: Olivenöl, Butter, Salz, Pfeffer, Chiliflocken, Senf, Zucker, Knoblauch, Zwiebeln, stückige Tomaten, Essig, Sojasauce. Brot fürs Pan con tomate backt Mario.
+Nicht bestellen, steht in der Vorratskammer: Olivenöl, Butter, Salz, Pfeffer, Chiliflocken, Senf, Zucker, Knoblauch, Zwiebeln, stückige Tomaten, Essig, Sojasauce. Brot fürs Pan con tomate backt Mario. Die Ofenkartoffeln nehmen 3 EL von diesem Olivenöl.
 
-Selbst kaufen, Woche ab 21.12.2026: etwa 1 kg küchenfertige Beiried am Stück. Richtwert vom 16.12.2026: als Hauptgang 250 g roh pro Person, mit vielen anderen Tellern 180 bis 220 g. Für drei Personen plus kalte Scheiben am 25.12. sind 800 g bis 1 kg passend. Die frühere Gurkerl-Packung Berger AMA Rind Beiried (Nr. 28458, ca. 1,16 kg, 35,37 € am 11.12.) kommt nicht in den Korb.
+Selbst kaufen, Woche ab 21.12.2026: etwa 1 kg küchenfertige Beiried am Stück, Fettdeckel dran lassen. Die Beiried ist das Roastbeef, die äußere Lende. Das Filet heißt Lungenbraten, liegt innen darunter und ist mager. Für Niedertemperatur ist die Beiried mit Fettkappe das passendere Stück. Fehlt sie, Rostbraten am Stück, gleiche Menge. Richtwert vom 16.12.2026: als Hauptgang 250 g roh pro Person, mit vielen anderen Tellern 180 bis 220 g. Für drei Personen plus kalte Scheiben am 25.12. sind 800 g bis 1 kg passend. Die frühere Gurkerl-Packung Berger AMA Rind Beiried (Nr. 28458, ca. 1,16 kg, 35,37 € am 11.12.) kommt nicht in den Korb.
 
 Wein, Stand 16.12.2026: Mario hat am 15.12.2026 zwei Flaschen vom Weingut Mayer am Pfarrplatz selbst gekauft. Nicht in den Gurkerl-Korb. Mayer Alkoholfrei Riesling: entalkoholisierter Riesling, 0,4 % vol im Shop des Weinguts, Datenblatt 33,1 g Restzucker pro Liter, 6,7 g Säure, lieblich, Trinktemperatur 9 bis 11 °C. Mayer Alkoholfrei Prickelnd: entalkoholisierter Schaumwein, unter 0,5 % vol, Restzucker etwa 44 bis 45 g pro Liter, Trinktemperatur 9 bis 11 °C. Der Evil Twin vom 12.12.2026 fällt weg.
 
 Selbst holen am 24.12. vormittags: 2 Baguette Crousto bei Öfferl, Donauzentrum, Wagramer Straße 94. Shops dort nur 9:00 bis 13:00 Uhr. Quelle der Öffnungszeit: Westfield Donau Zentrum, Weihnachtszeiten 2026.
 
-Das BIO-Sonnenblumenöl von Alnatura ist nativ und taugt nicht zum Frittieren. Deshalb das raffinierte Kitchin-Öl.
+Das BIO-Sonnenblumenöl von Alnatura ist nativ und schmeckt in der Mayo durch. Deshalb bleibt das raffinierte Kitchin-Öl, auch wenn die Kartoffeln in den Ofen gehen.
