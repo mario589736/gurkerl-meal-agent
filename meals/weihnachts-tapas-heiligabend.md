@@ -8,7 +8,7 @@ Ernährung: omnivor
 Tags: fest, weihnachten, tapas, heiligabend, nicht-wochenplan
 Meal-Prep: Heiligabend 24.12.2026, Reste am 25.12.
 
-Quelle/Grundlage: Hausmenü nach Marios Wunsch vom 11.12.2026. Patatas bravas, Gambas al ajillo und portugiesische Schokomousse als übliche Zubereitung, ohne einzelnes Blogrezept. Am 16.12.2026: Roastbeef etwa 1 kg zum Selbstkauf, dazu Koriander und Sojasauce. Zwei Flaschen hat Mario am 15.12.2026 selbst gekauft: Mayer Alkoholfrei Riesling und Mayer Alkoholfrei Prickelnd vom Weingut Mayer am Pfarrplatz. Am 18.12.2026: Kartoffeln im Ofen statt frittiert, Olivenöl aus dem Vorrat, Sonnenblumenöl nur für die Mayo. Beiried mit Fettdeckel, Niedertemperatur bei 80 °C. Ofenmethode nach emmikochteinfach.de, angepasst an die Sauce, die schon im Menü steht.
+Quelle/Grundlage: Hausmenü nach Marios Wunsch vom 11.12.2026. Patatas bravas, Gambas al ajillo und portugiesische Schokomousse als übliche Zubereitung, ohne einzelnes Blogrezept. Am 16.12.2026: Roastbeef etwa 1 kg zum Selbstkauf, dazu Koriander und Sojasauce. Zwei Flaschen hat Mario am 15.12.2026 selbst gekauft: Mayer Alkoholfrei Riesling und Mayer Alkoholfrei Prickelnd vom Weingut Mayer am Pfarrplatz. Am 18.12.2026: Kartoffeln im Ofen statt frittiert, Olivenöl aus dem Vorrat, Sonnenblumenöl nur für die Mayo. Beiried mit Fettdeckel. Am 18.12.2026 nachmittags hat Mario das Niedertemperatur-Rezept von fleischglueck.de gewählt (Roastbeef im Ofen). Rosmarin und Dijonsenf sind zuhause. Thymian und Salbei kommen frisch dazu. Die Soja-Koriander-Sauce bleibt im Schälchen daneben. Ofenkartoffeln nach emmikochteinfach.de, angepasst an die Sauce, die schon im Menü steht.
 
 Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, Emi) plus eine kleine Reserve für den 25.12., nicht die üblichen 6 Portionen. Gesund- und 30-Minuten-Regel gelten für dieses Menü nicht, das hat Mario am 11.12.2026 so gesagt. Brot fürs Pan con tomate backt Mario selbst. Zum Wischen der Teller holt er am 24.12. zwei frische Baguettes bei der Bio-Bäckerei Öfferl, nicht bei Gurkerl. Getränke sind für Mario und Anka. Der Aperitif ist eine Flasche Mionetto Orange Spritz. Den Wein hat Mario am 15.12.2026 selbst gekauft: eine Flasche Mayer Alkoholfrei Riesling und eine Flasche Mayer Alkoholfrei Prickelnd, beide vom Weingut Mayer am Pfarrplatz, entalkoholisiert mit Restalkohol unter 0,5 % vol. Die Flaschen kommen nicht in den Gurkerl-Korb. Das Roastbeef kauft Mario in der Woche ab 21.12.2026 selbst: etwa 1 kg küchenfertige Beiried am Stück, Fettdeckel dran lassen.
 
@@ -46,12 +46,16 @@ Nicht in den normalen Wochenplan nehmen. Bewusst für 3 Personen (Mario, Anka, E
 - Chiliflocken am Tisch (Vorrat)
 
 ### Roastbeef
+Mengen halbiert gegenüber dem Fleischglück-Rezept (dort 2 kg und 8 Portionen). Quelle: https://www.fleischglueck.de/magazin/roastbeef-im-ofen/
 - etwa 1 kg Beiried am Stück, küchenfertig, Fettdeckel dran lassen. Mario kauft sie in der Woche ab 21.12.2026 selbst, nicht bei Gurkerl. Ein kompaktes Stück, keine Steaks. 800 g gehen auch, wenn das Stück dick ist. Über 1 kg braucht ihr für diesen Abend nicht. Die Beiried ist das Roastbeef, die äußere Lende. Das Filet heißt beim Fleischer Lungenbraten und ist ein anderes Stück. Fehlt die Beiried, geht Rostbraten am Stück in derselben Menge, ebenfalls mit Fett.
-- Salz, Pfeffer (Vorrat). Nur mäßig salzen, die Sauce ist salzig.
-- 1 EL Olivenöl zum Anbraten (Vorrat)
-- 2 EL Sojasauce (Vorrat)
-- etwa 15 g frischer Koriander für die Sauce
-- Saft von etwa einer halben Limette
+- 1 EL Butter aus dem Vorrat zum Anbraten. Das Rezept nimmt Butterschmalz. Für die kurze halbe Minute pro Seite reicht Butter. Ein Spritzer Sonnenblumenöl aus der Mayo-Flasche hält sie davon ab zu bräunen.
+- 2 Knoblauchzehen in der Schale (Vorrat)
+- 2 Zweige Rosmarin (zuhause, Mario hat ihn)
+- etwa 5 g frischer Salbei, aus einer 20-g-Packung
+- etwa 5 g frischer Thymian, aus einer 20-g-Packung
+- 1 EL Dijonsenf (zuhause, Mario hat ihn)
+- Salz, Pfeffer (Vorrat). Wenig Salz auf die Kruste, die Sauce ist salzig.
+- 2 EL Sojasauce (Vorrat), etwa 15 g frischer Koriander und der Saft von einer halben Limette für das Schälchen neben den Scheiben
 
 ### Portugiesische Schokomousse (6 kleine Gläser)
 - 200 g Zartbitterschokolade, 70 %
@@ -95,11 +99,13 @@ Eier gesamt: 5 (1 Eigelb für die Mayo, 4 Eier für die Mousse). Das Eiweiß vom
 4. Zwei Baguette Crousto bei Öfferl im Donauzentrum holen, zwischen 9 und 13 Uhr. In ein Tuch einschlagen, damit die Kruste hält.
 
 ### Nachmittag
-5. Beiried eine Stunde vor dem Braten aus dem Kühlschrank nehmen, trocken tupfen. Fettdeckel dran lassen, nur grobe Sehnen abnehmen. Mäßig salzen und pfeffern. Die Sojasauce bleibt bis zum Servieren weg, in der heißen Pfanne brennt sie an.
-6. In der Pfanne rundum scharf anbraten. Danach bei 80 °C Ober- und Unterhitze garen, bis die Kerntemperatur 52 bis 54 °C zeigt. Bei etwa 1 kg dauert das nach dem Anbraten ungefähr 1,5 bis 2,5 Stunden, je nach Dicke. Das Thermometer entscheidet. 15 bis 20 Minuten ruhen lassen, erst dann dünn aufschneiden. Sauce: 2 EL Sojasauce, den gehackten Koriander und den Saft von einer halben Limette verrühren. In ein kleines Schälchen neben die Scheiben stellen.
+5. Beiried eine Stunde vor dem Braten aus dem Kühlschrank nehmen, trocken tupfen. Fettdeckel dran lassen, nur grobe Sehnen abnehmen. Thymian und Salbei fein hacken und mit 1 EL Dijonsenf verrühren. Zwei Knoblauchzehen in der Schale andrücken. Ofen auf 80 °C Ober- und Unterhitze.
+6. Beiried mit den Rosmarinzweigen und dem Knoblauch in der Butter von jeder Seite etwa 30 Sekunden anbraten. 5 Minuten ruhen lassen. Dann mit dem Kräutersenf bestreichen, wenig Salz und Pfeffer darauf. Aufs Blech, bei 80 °C garen, bis die Kerntemperatur 52 °C zeigt. Bei etwa 1 kg dauert das ungefähr 1,5 bis 2,5 Stunden, das Thermometer entscheidet. Das Original rechnet 3 Stunden für 2 kg und holt das Fleisch zwischen 50 und 55 °C heraus, weil es nachgart. In Folie 10 Minuten ruhen, erst dann aufschneiden. Sauce daneben: 2 EL Sojasauce, den gehackten Koriander und den Saft von einer halben Limette. Die Sojasauce kommt nicht in die heiße Pfanne.
+
+Uhr, wenn ihr um 18:00 esst: Fleisch so legen, dass es gegen 17:00 die 52 °C hat. Danach den Ofen auf 200 °C Umluft stellen und die Kartoffeln einschieben. Die brauchen 25 bis 30 Minuten. Das Fleisch bleibt in der Folie warm.
 
 ### Kurz vor dem Essen
-7. Kartoffeln schälen und in Würfel von etwa 1,5 bis 2 cm schneiden. Mit kaltem Wasser bedecken, salzen, optional 1 TL Natron oder Backpulver dazu. Ab dem Siedepunkt 8 Minuten kochen, abgießen, abdampfen und im Sieb einmal schütteln. Mit 3 EL Olivenöl, 1 TL geräuchertem Paprika und Salz mischen. Auf ein Blech verteilen, nicht stapeln. 25 bis 30 Minuten bei 200 °C Umluft, einmal wenden. Mayo und Sauce daneben stellen.
+7. Kartoffeln schälen und in Würfel von etwa 1,5 bis 2 cm schneiden. Mit kaltem Wasser bedecken, salzen, optional 1 TL Natron oder Backpulver dazu. Ab dem Siedepunkt 8 Minuten kochen, abgießen, abdampfen und im Sieb einmal schütteln. Mit 3 EL Olivenöl, 1 TL geräuchertem Paprika und Salz mischen. Auf ein Blech verteilen, nicht stapeln. 25 bis 30 Minuten bei 200 °C Umluft, einmal wenden. Das Vorkochen geht, während das Fleisch im 80-Grad-Ofen liegt. Mayo und Sauce daneben stellen.
 8. Padrón trocken tupfen, in Olivenöl braten, bis die Haut Blasen wirft, salzen. Einzelne Schoten sind sehr scharf.
 9. Chorizo in Scheiben, in der trockenen Pfanne im eigenen Fett 3 bis 4 Minuten braten.
 10. Garnelen auftauen, abspülen und trocken tupfen. Olivenöl mit Knoblauchscheiben kurz erwärmen, Garnelen von jeder Seite etwa 2 Minuten braten, mit Petersilie und Salz fertig machen. Chili erst am Tisch.
@@ -111,7 +117,7 @@ Eier gesamt: 5 (1 Eigelb für die Mayo, 4 Eier für die Mousse). Das Eiweiß vom
 
 ## Für Emi
 
-Kartoffeln mit Mayo. Bravas-Sauce, Chili und die einzelne scharfe Padrón bleiben bei den Erwachsenen. Chorizo ist nur für Mario und Anka. Garnelen ohne Chili. Vom Roastbeef die stärker durchgebratenen Randstücke, ohne die Koriander-Sojasauce. Die Sauce ist salzig und kräuterig und bleibt bei Mario und Anka, außer Emi will davon kosten. Pico ohne Zwiebel und ohne Chili. Brot mit Tomate, ohne Knoblauch. Baguette zum Wischen ist auch für Emi da. Oliven sind ohne Stein. Manchego in kleinen Stücken, wenn sie Käse mag. Mayo und Mousse sind mit rohem Ei. Aperitif und Wein sind nur für Mario und Anka.
+Kartoffeln mit Mayo. Bravas-Sauce, Chili und die einzelne scharfe Padrón bleiben bei den Erwachsenen. Chorizo ist nur für Mario und Anka. Garnelen ohne Chili. Vom Roastbeef die stärker durchgebratenen Randstücke. Senfkruste und Koriander-Sojasauce bleiben bei Mario und Anka, außer Emi will davon kosten. Die Sauce ist salzig und kräuterig. Pico ohne Zwiebel und ohne Chili. Brot mit Tomate, ohne Knoblauch. Baguette zum Wischen ist auch für Emi da. Oliven sind ohne Stein. Manchego in kleinen Stücken, wenn sie Käse mag. Mayo und Mousse sind mit rohem Ei. Aperitif und Wein sind nur für Mario und Anka.
 
 ## Aufbewahrung
 
@@ -119,7 +125,7 @@ Mousse hält sich im Kühlschrank bis zum 25.12. Mayo wegen des rohen Eis ebenfa
 
 ## Einkauf Gurkerl
 
-Nicht vor dem 22.12.2026 in den Korb legen, damit Padrón und Kräuter frisch ankommen. Vorher den Korb prüfen: Ankas Wocheneinkauf ab 21.12. nicht anrühren und nichts doppelt hineinlegen. Preise sind Xtra-Preise vom 11.12.2026 und werden beim Befüllen neu gelesen. Die Baguettes, die zwei Weinflaschen und das Beiried kommen nicht in diesen Korb.
+Nicht vor dem 22.12.2026 in den Korb legen, damit Padrón und Kräuter frisch ankommen. Vorher den Korb prüfen: Ankas Wocheneinkauf ab 21.12. nicht anrühren und nichts doppelt hineinlegen. Preise sind Xtra-Preise vom 11.12.2026 und werden beim Befüllen neu gelesen. Die Baguettes, die zwei Weinflaschen und das Beiried kommen nicht in diesen Korb. Rosmarin und Dijonsenf kommen nicht in den Korb, die hat Mario.
 
 | Produkt | Nr. | Menge | Preis | Für |
 |---|---|---|---|---|
@@ -135,16 +141,18 @@ Nicht vor dem 22.12.2026 in den Korb legen, damit Padrón und Kräuter frisch an
 | Manchego semicurado DOP, 150 g | 32582 | 1 | 4,89 € | zum Teilen |
 | BIO Rispenparadeiser, 500 g | 42201 | 2 | 7,18 € | Pico und Pan con tomate |
 | Altschachl Koriander, 20 g | 8134 | 2 | 4,38 € | Pico und Roastbeef-Sauce, Favorit für roh. Preis vom 11.12. war 2,19 € pro Packung |
+| Altschachl Thymian, 20 g | 8138 | 1 | 2,29 € | Senfkruste, Stand 18.12.2026 |
+| Altschachl Salbei, 20 g | 8137 | 1 | 2,29 € | Senfkruste, Stand 18.12.2026 |
 | BIO Limette, lose | 30145 | 2 | 1,18 € | Pico und Roastbeef-Sauce |
 | Petersilie frisch, im Bund, 30 g | 7743 | 1 | 0,99 € | Garnelen |
 | Zitrone, lose | 24243 | 1 | 0,99 € | Mayo. BIO nur als 500-g-Netz |
 | Mionetto Orange Spritz Aperitivo alkoholfrei, 0,75 l | 47652 | 1 | 14,55 € | Aperitif für Mario und Anka |
 
-Summe am 11.12.2026 ohne Wein und ohne Beiried: 16 Produkte, 22 Packungen, 75,41 €. Ohne die Eier: 72,09 €. Die zweite Koriander-Packung ist mit dem Stückpreis vom 11.12. gerechnet.
+Summe am 11.12.2026 ohne Wein und ohne Beiried: 16 Produkte, 22 Packungen, 75,41 €. Ohne die Eier: 72,09 €. Die zweite Koriander-Packung ist mit dem Stückpreis vom 11.12. gerechnet. Thymian und Salbei sind am 18.12.2026 dazugekommen, je 2,29 €.
 
 Der Mayer Alkoholfrei als Cuvée (Gurkerl Nr. 38166, Grüner Veltliner, Riesling, Weißburgunder, Welschriesling) kommt nicht in den Korb. Das ist eine andere Flasche als die beiden, die Mario gekauft hat.
 
-Nicht bestellen, steht in der Vorratskammer: Olivenöl, Butter, Salz, Pfeffer, Chiliflocken, Senf, Zucker, Knoblauch, Zwiebeln, stückige Tomaten, Essig, Sojasauce. Brot fürs Pan con tomate backt Mario. Die Ofenkartoffeln nehmen 3 EL von diesem Olivenöl.
+Nicht bestellen, steht in der Vorratskammer: Olivenöl, Butter, Salz, Pfeffer, Chiliflocken, Senf, Zucker, Knoblauch, Zwiebeln, stückige Tomaten, Essig, Sojasauce. Brot fürs Pan con tomate backt Mario. Die Ofenkartoffeln nehmen 3 EL von diesem Olivenöl. Rosmarin und Dijonsenf hat Mario zuhause.
 
 Selbst kaufen, Woche ab 21.12.2026: etwa 1 kg küchenfertige Beiried am Stück, Fettdeckel dran lassen. Die Beiried ist das Roastbeef, die äußere Lende. Das Filet heißt Lungenbraten, liegt innen darunter und ist mager. Für Niedertemperatur ist die Beiried mit Fettkappe das passendere Stück. Fehlt sie, Rostbraten am Stück, gleiche Menge. Richtwert vom 16.12.2026: als Hauptgang 250 g roh pro Person, mit vielen anderen Tellern 180 bis 220 g. Für drei Personen plus kalte Scheiben am 25.12. sind 800 g bis 1 kg passend. Die frühere Gurkerl-Packung Berger AMA Rind Beiried (Nr. 28458, ca. 1,16 kg, 35,37 € am 11.12.) kommt nicht in den Korb.
 
