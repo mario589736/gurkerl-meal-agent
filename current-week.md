@@ -1,7 +1,7 @@
 # Aktueller Wochenplan: 14.12. bis 20.12.2026
 
 Modus: healthy
-Status: angepasst am 18.12.2026. Freitag One-Pot-Pasta mit Zucchini, Tomaten und Feta statt Blechgemüse. Sonntag bleibt die Kichererbsen-Linsen-Pfanne. Kein neuer Einkauf.
+Status: angepasst am 18.12.2026. Freitag One-Pot-Pasta mit Zucchini, Tomaten und Feta statt Blechgemüse. Abends als Lieblingsgericht bestätigt (Beliebt: ja). Sonntag bleibt die Kichererbsen-Linsen-Pfanne. Kein neuer Einkauf.
 
 | Tag | Mittag | Abendessen |
 |---|---|---|
@@ -18,7 +18,7 @@ Status: angepasst am 18.12.2026. Freitag One-Pot-Pasta mit Zucchini, Tomaten und
 - `meals/healthy-bohnen-kaese-wraps.md` (6 Portionen)
 - `meals/healthy-rote-linsen-pasta.md` (6 Portionen)
 - `meals/healthy-ofen-frittata.md` (6 Portionen)
-- `meals/healthy-one-pot-pasta-zucchini-feta.md` (6 Portionen, Freitag)
+- `meals/healthy-one-pot-pasta-zucchini-feta.md` (6 Portionen, Freitag, Beliebt: ja seit 18.12.2026)
 - `meals/healthy-shakshuka-weisse-bohnen.md` (6 Portionen, Samstag)
 - `meals/healthy-kichererbsen-linsen-pfanne.md` (6 Portionen, Sonntag)
 
@@ -37,3 +37,4 @@ Paprika aus dem Korb vom 11.12.: 7 Stück. Donnerstag Frittata 2, Freitag Pasta 
 - Vollkornbrot backt Mario selbst, nicht über Gurkerl.
 - Pasta, rote Linsen, Reis, Bulgur und stückige Tomaten sind Vorrat (pantry.md), nicht neu bestellt.
 - Freitag 18.12. um 19:00 Massage. One-Pot-Pasta um 17:00 anfangen, Essen gegen 17:30.
+- One-Pot-Pasta mit Zucchini, Tomaten und Feta ist seit dem Abendessen am 18.12.2026 ein Lieblingsgericht.

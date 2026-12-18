@@ -3,11 +3,14 @@
 Portionen: 6
 Aufwand: niedrig
 Healthy: ja
+Beliebt: ja
 Ernährung: vegetarisch
-Tags: healthy, vegetarisch, one-pot, familienfreundlich, werktag
+Tags: healthy, vegetarisch, one-pot, familienfreundlich, werktag, liebling
 Meal-Prep: Abendessen + Mittagessen am Folgetag
 
 Quelle/Grundlage: https://rezepte.webstone.at/doku.php?id=cooking:vegetarisch:one_pot_pasta_mit_zucchini_tomate_und_feta
+
+Lieblingsgericht seit 18.12.2026. Mario hat es an dem Abend gekocht und als ausgezeichnet bestätigt.
 
 ## Zutaten
 

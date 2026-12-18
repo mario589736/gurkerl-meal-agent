@@ -18,6 +18,7 @@ Standard-Portionen: 6
 - Werktags nur `Aufwand: niedrig` einplanen.
 - Keine Vollkornpasta: Anka und Emi essen sie nicht. Pasta immer Kitchin Eigenmarke.
 - Gerichte mit `Beliebt: nein` nie automatisch einplanen (kamen in der Familie nicht gut an).
+- Gerichte mit `Beliebt: ja` sind Lieblingsgerichte und werden bei der automatischen Wochenplanung bevorzugt vorgeschlagen, soweit Healthy, Aufwand und der Wechsel zur Vorwoche passen.
 
 ## Healthy-Kriterien
 
@@ -28,4 +29,3 @@ Ein Gericht bekommt `Healthy: ja`, wenn es:
 - überwiegend aus wenig verarbeiteten Grundzutaten besteht,
 - als alltagstaugliche vollständige Mahlzeit funktioniert,
 - und nicht bloß wegen eines einzelnen „Superfoods“ als gesund bezeichnet wird.
-
