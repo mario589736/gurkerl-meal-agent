@@ -19,6 +19,7 @@ Standard-Portionen: 6
 - Keine Vollkornpasta: Anka und Emi essen sie nicht. Pasta immer Kitchin Eigenmarke.
 - Gerichte mit `Beliebt: nein` nie automatisch einplanen (kamen in der Familie nicht gut an).
 - Gerichte mit `Beliebt: ja` sind Lieblingsgerichte und werden bei der automatischen Wochenplanung bevorzugt vorgeschlagen, soweit Healthy, Aufwand und der Wechsel zur Vorwoche passen.
+- Thermomix als Küchenhilfe einplanen, wo er Sinn macht (Saucen, Emulsionen, Teige, Pürees, Schmelzen, Knoblauch oder Zwiebel fürs Andünsten hacken). Gemüse, das sauber geschnitten gehört (Würfel, Scheiben, Streifen für Pfanne, Blech oder Salat), weiter mit dem Messer schneiden.
 
 ## Healthy-Kriterien
 
