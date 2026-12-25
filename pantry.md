@@ -11,10 +11,16 @@ Sachen die immer zu Hause sind. Werden nie bestellt.
 - Salz
 - Pfeffer
 - Paprikapulver
+- Geräuchertes Paprikapulver (mild)
 - Kreuzkümmel
 - Kurkuma
 - Chiliflocken
+- Chilipulver-Gewürzmischung
+- Gelbes Currypulver
+- Garam Masala
 - Oregano
+- Basilikum (getrocknet)
+- Thymian (getrocknet)
 - Knoblauchpulver
 - Zimt
 - Muskatnuss
@@ -27,6 +33,9 @@ Sachen die immer zu Hause sind. Werden nie bestellt.
 - Pasta (Spaghetti, Penne)
 - Mehl
 - Zucker
+- Staubzucker
+- Maisstärke
+- Weinstein-Backpulver
 - Haferflocken
 - Linsen (rote)
 - Kokosmilch (Dose)
@@ -43,3 +52,5 @@ Sachen die immer zu Hause sind. Werden nie bestellt.
 - Tomatenmark
 - Stückige Tomaten (Dose)
 - Gemüsebrühe
+- Tahin
+- Erdnussmus
